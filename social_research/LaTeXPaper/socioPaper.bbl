@@ -1,0 +1,2809 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/apasortcite//global/global/global}
+    \entry{afghari_contrasting_2019}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=656f74553884cb2fe9e9ed3b2e66f0cf}{%
+           family={Afghari},
+           familyi={A\bibinitperiod},
+           given={Amir\bibnamedelima Pooyan},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c8d8fa70b85a0ed916bf5da8a370398e}{%
+           family={Washington},
+           familyi={W\bibinitperiod},
+           given={Simon},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a79d5374d4b756fc478ec0cdeb38d875}{%
+           family={Prato},
+           familyi={P\bibinitperiod},
+           given={Carlo},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=216568c98edbe9f4fdbbd3fde99104ab}{%
+           family={Haque},
+           familyi={H\bibinitperiod},
+           given={Md\bibnamedelima Mazharul},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{002a1f9e6721a0fc82dd79660c1b3843}
+      \strng{fullhash}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \strng{fullhashraw}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \strng{bibnamehash}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \strng{authorbibnamehash}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \strng{authornamehash}{002a1f9e6721a0fc82dd79660c1b3843}
+      \strng{authorfullhash}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \strng{authorfullhashraw}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{22136657}
+      \field{journaltitle}{Analytic Methods in Accident Research}
+      \field{month}{12}
+      \field{title}{Contrasting case-wise deletion with multiple imputation and latent variable approaches to dealing with missing observations in count regression models}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{24}
+      \field{year}{2019}
+      \field{urldateera}{ce}
+      \field{pages}{100104}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.amar.2019.100104
+      \endverb
+      \verb{urlraw}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S2213665719300491
+      \endverb
+      \verb{url}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S2213665719300491
+      \endverb
+    \endentry
+    \entry{assari_parental_2018}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=802aa94a2e01766e2cf9afc025e19443}{%
+           family={Assari},
+           familyi={A\bibinitperiod},
+           given={Shervin},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Multidisciplinary Digital Publishing Institute}%
+      }
+      \strng{namehash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{fullhash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{fullhashraw}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{bibnamehash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{authorbibnamehash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{authornamehash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{authorfullhash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{authorfullhashraw}{802aa94a2e01766e2cf9afc025e19443}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Background. The Minorities’ Diminished Return theory suggests that education attainment and other socioeconomic resources have smaller effects on the health and well-being of African Americans and other racial and ethnic minorities compared to Whites. Racial and ethnic differences in the processes involved with educational upward mobility may contribute to the diminished returns of education attainment for African Americans compared to Whites. Aim: This study compared African Americans and non-Hispanic Whites for the effect of parental education attainment on educational upward mobility and explored gender differences in these effects. Methods. The National Survey of American Life (NSAL 2003) is a nationally representative survey of American adults. Participants included 891 non-Hispanic White and 3570 African American adults. Gender, race/ethnicity, age, highest parental education attainment, and respondents’ educational attainment were measured. Data were analyzed using linear regression models. Results. Overall, higher parental education attainment was associated with higher educational upward mobility (b = 0.34, p {<} 0.001), however, this boosting effect was significantly smaller for African Americans compared to Whites (b = −0.13, p = 0.003). Our further analysis showed that race by parental education attainment can be found for females (b = −0.14, p = 0.013) but not males (p {>} 0.05). Conclusion. African American females are at a disadvantage compared to White females regarding the effect of parental education attainment on their educational upward mobility, a phenomenon which could not be observed when comparing African American and White males. These results advocate for taking intersectionality frameworks to study the effects of race, gender, and class in the US.}
+      \field{issn}{2076-328X}
+      \field{journaltitle}{Behavioral Sciences}
+      \field{month}{11}
+      \field{note}{Number: 11}
+      \field{number}{11}
+      \field{title}{Parental {Education} {Attainment} and {Educational} {Upward} {Mobility}; {Role} of {Race} and {Gender}}
+      \field{urlday}{8}
+      \field{urlmonth}{5}
+      \field{urlyear}{2025}
+      \field{volume}{8}
+      \field{year}{2018}
+      \field{urldateera}{ce}
+      \field{pages}{107}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/bs8110107
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/cframecollisions/Zotero/storage/UM6RP4NB/Assari - 2018 - Parental Education Attainment and Educational Upward Mobility\; Role of Race and Gender.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2076-328X/8/11/107
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2076-328X/8/11/107
+      \endverb
+      \keyw{African Americans,educational mobility,racism,social mobility,socioeconomic mobility,socioeconomic status (SES)}
+    \endentry
+    \entry{bottiani_multilevel_2017}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=36e67da9259d2fd5df12df81047a5e7b}{%
+           family={Bottiani},
+           familyi={B\bibinitperiod},
+           given={Jessika\bibnamedelima H.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=beed01309afae6a1ac0dc7d3ca14bf6e}{%
+           family={Bradshaw},
+           familyi={B\bibinitperiod},
+           given={Catherine\bibnamedelima P.},
+           giveni={C\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=51670916458a9061ec9c2ce085d6e2ff}{%
+           family={Mendelson},
+           familyi={M\bibinitperiod},
+           given={Tamar},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{598a66ddfd6bcde36c33c7abcc4f30b9}
+      \strng{fullhash}{155429362c6d9f208992aa50b65fd2cf}
+      \strng{fullhashraw}{155429362c6d9f208992aa50b65fd2cf}
+      \strng{bibnamehash}{155429362c6d9f208992aa50b65fd2cf}
+      \strng{authorbibnamehash}{155429362c6d9f208992aa50b65fd2cf}
+      \strng{authornamehash}{598a66ddfd6bcde36c33c7abcc4f30b9}
+      \strng{authorfullhash}{155429362c6d9f208992aa50b65fd2cf}
+      \strng{authorfullhashraw}{155429362c6d9f208992aa50b65fd2cf}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{1939-2176, 0022-0663}
+      \field{journaltitle}{Journal of Educational Psychology}
+      \field{month}{5}
+      \field{number}{4}
+      \field{shorttitle}{A multilevel examination of racial disparities in high school discipline}
+      \field{title}{A multilevel examination of racial disparities in high school discipline: {Black} and white adolescents’ perceived equity, school belonging, and adjustment problems.}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{109}
+      \field{year}{2017}
+      \field{urldateera}{ce}
+      \field{pages}{532\bibrangedash 545}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1037/edu0000155
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.apa.org/doi/10.1037/edu0000155
+      \endverb
+      \verb{url}
+      \verb https://doi.apa.org/doi/10.1037/edu0000155
+      \endverb
+    \endentry
+    \entry{buuren_flexible_2021}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4c5742dea00885b0aa447b833696d174}{%
+           family={Buuren},
+           familyi={B\bibinitperiod},
+           given={Stef\bibnamedelima van},
+           giveni={S\bibinitperiod\bibinitdelim v\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{location}{1}{%
+        {Boca Raton}%
+      }
+      \list{publisher}{1}{%
+        {Chapman \& Hall/CRC}%
+      }
+      \strng{namehash}{4c5742dea00885b0aa447b833696d174}
+      \strng{fullhash}{4c5742dea00885b0aa447b833696d174}
+      \strng{fullhashraw}{4c5742dea00885b0aa447b833696d174}
+      \strng{bibnamehash}{4c5742dea00885b0aa447b833696d174}
+      \strng{authorbibnamehash}{4c5742dea00885b0aa447b833696d174}
+      \strng{authornamehash}{4c5742dea00885b0aa447b833696d174}
+      \strng{authorfullhash}{4c5742dea00885b0aa447b833696d174}
+      \strng{authorfullhashraw}{4c5742dea00885b0aa447b833696d174}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Second edition}
+      \field{isbn}{978-1-032-17863-9}
+      \field{series}{Chapman \& {Hall}/{CRC} interdisciplinary statistics series}
+      \field{title}{Flexible imputation of missing data}
+      \field{year}{2021}
+    \endentry
+    \entry{condron_disparities_2003}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=3fb9b8afcc83881a754ec2552c47aab3}{%
+           family={Condron},
+           familyi={C\bibinitperiod},
+           given={Dennis\bibnamedelima J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4fb3d5a936a42523a1f64e627a53aef4}{%
+           family={Roscigno},
+           familyi={R\bibinitperiod},
+           given={Vincent\bibnamedelima J.},
+           giveni={V\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{fullhash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{fullhashraw}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{bibnamehash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{authorbibnamehash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{authornamehash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{authorfullhash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{authorfullhashraw}{f37a37cf6a463e5d298e8737da6f93d1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{00380407}
+      \field{journaltitle}{Sociology of Education}
+      \field{month}{1}
+      \field{number}{1}
+      \field{shorttitle}{Disparities within}
+      \field{title}{Disparities within: {Unequal} {Spending} and {Achievement} in an {Urban} {School} {District}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{76}
+      \field{year}{2003}
+      \field{urldateera}{ce}
+      \field{pages}{18}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.2307/3090259
+      \endverb
+      \verb{urlraw}
+      \verb https://www.jstor.org/stable/3090259?origin=crossref
+      \endverb
+      \verb{url}
+      \verb https://www.jstor.org/stable/3090259?origin=crossref
+      \endverb
+    \endentry
+    \entry{conley_you_2019}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2000b5bfc76bc86aaa0e23f3deb7d62d}{%
+           family={Conley},
+           familyi={C\bibinitperiod},
+           given={Dalton},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{location}{1}{%
+        {New York London}%
+      }
+      \list{publisher}{1}{%
+        {W.W. Norton}%
+      }
+      \strng{namehash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{fullhash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{fullhashraw}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{bibnamehash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{authorbibnamehash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{authornamehash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{authorfullhash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{authorfullhashraw}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{edition}{Sixth edition}
+      \field{isbn}{978-0-393-67417-0}
+      \field{shorttitle}{You may ask yourself}
+      \field{title}{You may ask yourself: an introduction to thinking like a sociologist}
+      \field{year}{2019}
+    \endentry
+    \entry{crenshawDemarginalizingIntersectionRace1989}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=844bed368c0f9e210a983ceb0cc77ef0}{%
+           family={Crenshaw},
+           familyi={C\bibinitperiod},
+           given={Kimberle},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{fullhash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{fullhashraw}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{bibnamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorbibnamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authornamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorfullhash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorfullhashraw}{844bed368c0f9e210a983ceb0cc77ef0}
+      \field{extraname}{1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{number}{1}
+      \field{title}{Demarginalizing the {{Intersection}} of {{Race}} and {{Sex}}: {{A Black Feminist Critique}} of {{Antidiscrimination Doctrine}}, {{Feminist Theory}} and {{Antiracist Politics}}}
+      \field{volume}{1989}
+      \field{year}{1989}
+      \field{dateera}{ce}
+      \verb{file}
+      \verb /home/cframecollisions/Zotero/storage/SJMITZG5/Crenshaw - 1989 - Demarginalizing the Intersection of Race and Sex A Black Feminist Critique of Antidiscrimination Do.pdf
+      \endverb
+    \endentry
+    \entry{crenshawMappingMarginsIntersectionality1991}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=844bed368c0f9e210a983ceb0cc77ef0}{%
+           family={Crenshaw},
+           familyi={C\bibinitperiod},
+           given={Kimberle},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Stanford Law Review}%
+      }
+      \strng{namehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{fullhash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{fullhashraw}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{bibnamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorbibnamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authornamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorfullhash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorfullhashraw}{844bed368c0f9e210a983ceb0cc77ef0}
+      \field{extraname}{2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{eprinttype}{jstor}
+      \field{issn}{0038-9765}
+      \field{journaltitle}{Stanford Law Review}
+      \field{number}{6}
+      \field{shorttitle}{Mapping the {{Margins}}}
+      \field{title}{Mapping the {{Margins}}: {{Intersectionality}}, {{Identity Politics}}, and {{Violence}} against {{Women}} of {{Color}}}
+      \field{urlday}{2}
+      \field{urlmonth}{11}
+      \field{urlyear}{2025}
+      \field{volume}{43}
+      \field{year}{1991}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{1241\bibrangedash 1299}
+      \range{pages}{59}
+      \verb{doi}
+      \verb 10.2307/1229039
+      \endverb
+      \verb{eprint}
+      \verb 1229039
+      \endverb
+      \verb{file}
+      \verb /home/cframecollisions/Zotero/storage/7I92F2UJ/Crenshaw - 1991 - Mapping the Margins Intersectionality, Identity Politics, and Violence against Women of Color.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.jstor.org/stable/1229039
+      \endverb
+      \verb{url}
+      \verb https://www.jstor.org/stable/1229039
+      \endverb
+    \endentry
+    \entry{del_toro_when_2024}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=fd080bbb56746534f974082255b3b0e9}{%
+           family={Del\bibnamedelima Toro},
+           familyi={D\bibinitperiod\bibinitdelim T\bibinitperiod},
+           given={Juan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd4a3913bffad0009e09d31a11278c40}{%
+           family={Legette},
+           familyi={L\bibinitperiod},
+           given={Kamilah},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0b13e2399284c2c738a16a4e09c2378f}{%
+           family={Christophe},
+           familyi={C\bibinitperiod},
+           given={N.\bibnamedelimi Keita},
+           giveni={N\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=beeb847e6e06efa4181049a1074540ea}{%
+           family={Pasco},
+           familyi={P\bibinitperiod},
+           given={Michelle},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8ecb5f73a9c99aebc52c8c76e5e73f7}{%
+           family={Miller-Cotto},
+           familyi={M\bibinithyphendelim C\bibinitperiod},
+           given={Dana},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a850ef1447447b0802bacdbab11ce3f4}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Ming-Te},
+           giveni={M\bibinithyphendelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{3da181668e6eb7e33a4c6b6f1bd3e945}
+      \strng{fullhash}{0f732df0b3cc5d154c7187458fe77f2e}
+      \strng{fullhashraw}{0f732df0b3cc5d154c7187458fe77f2e}
+      \strng{bibnamehash}{0f732df0b3cc5d154c7187458fe77f2e}
+      \strng{authorbibnamehash}{0f732df0b3cc5d154c7187458fe77f2e}
+      \strng{authornamehash}{3da181668e6eb7e33a4c6b6f1bd3e945}
+      \strng{authorfullhash}{0f732df0b3cc5d154c7187458fe77f2e}
+      \strng{authorfullhashraw}{0f732df0b3cc5d154c7187458fe77f2e}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{1939-0599, 0012-1649}
+      \field{journaltitle}{Developmental Psychology}
+      \field{month}{12}
+      \field{number}{12}
+      \field{shorttitle}{When ethnic–racial discrimination from math teachers spills over and predicts the math adjustment of nondiscriminated adolescents}
+      \field{title}{When ethnic–racial discrimination from math teachers spills over and predicts the math adjustment of nondiscriminated adolescents: {The} mediating role of math classroom climate perceptions.}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{60}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \field{pages}{2242\bibrangedash 2257}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1037/dev0001833
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.apa.org/doi/10.1037/dev0001833
+      \endverb
+      \verb{url}
+      \verb https://doi.apa.org/doi/10.1037/dev0001833
+      \endverb
+    \endentry
+    \entry{delgado_critical_2020}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ba6cdc6504fea19c099e8021b40f8f8d}{%
+           family={Delgado},
+           familyi={D\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e9d154a0b17eef701460fe5081774e58}{%
+           family={Stefancic},
+           familyi={S\bibinitperiod},
+           given={Jean},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {New York University Press}%
+      }
+      \strng{namehash}{5dddf2819729664c41e669425879efde}
+      \strng{fullhash}{5dddf2819729664c41e669425879efde}
+      \strng{fullhashraw}{5dddf2819729664c41e669425879efde}
+      \strng{bibnamehash}{5dddf2819729664c41e669425879efde}
+      \strng{authorbibnamehash}{5dddf2819729664c41e669425879efde}
+      \strng{authornamehash}{5dddf2819729664c41e669425879efde}
+      \strng{authorfullhash}{5dddf2819729664c41e669425879efde}
+      \strng{authorfullhashraw}{5dddf2819729664c41e669425879efde}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{isbn}{978-1-4798-5139-3}
+      \field{month}{12}
+      \field{shorttitle}{Critical {Race} {Theory} ({Third} {Edition})}
+      \field{title}{Critical {Race} {Theory} ({Third} {Edition}): {An} {Introduction}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2020}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.18574/nyu/9781479851393.001.0001
+      \endverb
+      \verb{urlraw}
+      \verb https://www.degruyter.com/document/doi/10.18574/nyu/9781479851393.001.0001/html
+      \endverb
+      \verb{url}
+      \verb https://www.degruyter.com/document/doi/10.18574/nyu/9781479851393.001.0001/html
+      \endverb
+    \endentry
+    \entry{georgiades_emotional_2013}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=aea71cdf9940f67410d3b6c8d02c9fa0}{%
+           family={Georgiades},
+           familyi={G\bibinitperiod},
+           given={Katholiki},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c45c38d908aff3deb3473006b8db92b0}{%
+           family={Boyle},
+           familyi={B\bibinitperiod},
+           given={Michael\bibnamedelima H.},
+           giveni={M\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=864f5586b007ec9dcf6c108e636e6756}{%
+           family={Fife},
+           familyi={F\bibinitperiod},
+           given={Kelly\bibnamedelima A.},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{03065c4c17425dd5cbcbb0101855f84d}
+      \strng{fullhash}{8ba76153857871551da8dc1cff24d45a}
+      \strng{fullhashraw}{8ba76153857871551da8dc1cff24d45a}
+      \strng{bibnamehash}{8ba76153857871551da8dc1cff24d45a}
+      \strng{authorbibnamehash}{8ba76153857871551da8dc1cff24d45a}
+      \strng{authornamehash}{03065c4c17425dd5cbcbb0101855f84d}
+      \strng{authorfullhash}{8ba76153857871551da8dc1cff24d45a}
+      \strng{authorfullhashraw}{8ba76153857871551da8dc1cff24d45a}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{0047-2891, 1573-6601}
+      \field{journaltitle}{Journal of Youth and Adolescence}
+      \field{month}{9}
+      \field{number}{9}
+      \field{shorttitle}{Emotional and {Behavioral} {Problems} {Among} {Adolescent} {Students}}
+      \field{title}{Emotional and {Behavioral} {Problems} {Among} {Adolescent} {Students}: {The} {Role} of {Immigrant}, {Racial}/{Ethnic} {Congruence} and {Belongingness} in {Schools}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{42}
+      \field{year}{2013}
+      \field{urldateera}{ce}
+      \field{pages}{1473\bibrangedash 1492}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1007/s10964-012-9868-2
+      \endverb
+      \verb{urlraw}
+      \verb http://link.springer.com/10.1007/s10964-012-9868-2
+      \endverb
+      \verb{url}
+      \verb http://link.springer.com/10.1007/s10964-012-9868-2
+      \endverb
+    \endentry
+    \entry{jamshidian_tests_2010}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=046f28d4cf35035786f7a8cd7c1fdbf8}{%
+           family={Jamshidian},
+           familyi={J\bibinitperiod},
+           given={Mortaza},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c51d674d94647fcd724681d12beb8fa}{%
+           family={Jalal},
+           familyi={J\bibinitperiod},
+           given={Siavash},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{fullhash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{fullhashraw}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{bibnamehash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{authorbibnamehash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{authornamehash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{authorfullhash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{authorfullhashraw}{46dd5de89bd247e759f97d4b9963f874}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Test of homogeneity of covariances (or homoscedasticity) among several groups has many applications in statistical analysis. In the context of incomplete data analysis, tests of homoscedasticity among groups of cases with identical missing data patterns have been proposed to test whether data are missing completely at random (MCAR). These tests of MCAR require large sample sizes n and/or large group sample sizes n i , and they usually fail when applied to nonnormal data. Hawkins (Technometrics 23:105–110, 1981) proposed a test of multivariate normality and homoscedasticity that is an exact test for complete data when n i are small. This paper proposes a modification of this test for complete data to improve its performance, and extends its application to test of homoscedasticity and MCAR when data are multivariate normal and incomplete. Moreover, it is shown that the statistic used in the Hawkins test in conjunction with a nonparametric k -sample test can be used to obtain a nonparametric test of homoscedasticity that works well for both normal and nonnormal data. It is explained how a combination of the proposed normal-theory Hawkins test and the nonparametric test can be employed to test for homoscedasticity, MCAR, and multivariate normality. Simulation studies show that the newly proposed tests generally outperform their existing competitors in terms of Type I error rejection rates. Also, a power study of the proposed tests indicates good power. The proposed methods use appropriate missing data imputations to impute missing data. Methods of multiple imputation are described and one of the methods is employed to confirm the result of our single imputation methods. Examples are provided where multiple imputation enables one to identify a group or groups whose covariance matrices differ from the majority of other groups.}
+      \field{issn}{0033-3123, 1860-0980}
+      \field{journaltitle}{Psychometrika}
+      \field{month}{12}
+      \field{number}{4}
+      \field{title}{Tests of {Homoscedasticity}, {Normality}, and {Missing} {Completely} at {Random} for {Incomplete} {Multivariate} {Data}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{75}
+      \field{year}{2010}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{649\bibrangedash 674}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/s11336-010-9175-3
+      \endverb
+      \verb{urlraw}
+      \verb https://www.cambridge.org/core/product/identifier/S0033312300021232/type/journal_article
+      \endverb
+      \verb{url}
+      \verb https://www.cambridge.org/core/product/identifier/S0033312300021232/type/journal_article
+      \endverb
+    \endentry
+    \entry{jones_benefits_2024}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8c56d5b961896c9098ec25ff84b5c985}{%
+           family={Jones},
+           familyi={J\bibinitperiod},
+           given={Chelsie},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{fullhash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{fullhashraw}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{bibnamehash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{authorbibnamehash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{authornamehash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{authorfullhash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{authorfullhashraw}{8c56d5b961896c9098ec25ff84b5c985}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Capstone Projects and Master's Theses}
+      \field{month}{5}
+      \field{title}{Benefits of {Early} {Childhood} {Education} on {Later} {Adult} {Life}}
+      \field{year}{2024}
+      \verb{file}
+      \verb text/html Attachment:/home/cframecollisions/Zotero/storage/RS6Y9UQE/1721.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://digitalcommons.csumb.edu/caps_thes_all/1721
+      \endverb
+      \verb{url}
+      \verb https://digitalcommons.csumb.edu/caps_thes_all/1721
+      \endverb
+    \endentry
+    \entry{kaoOptimismAchievementEducational2022}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9011879a1ce0b6c0401e4e907cddd3a1}{%
+           family={Kao},
+           familyi={K\bibinitperiod},
+           given={Grace},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=138b13bf656b470710fda8cb4c765186}{%
+           family={Tienda},
+           familyi={T\bibinitperiod},
+           given={Marta},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{bookauthor}{3}{}{%
+        {{hash=983635574d8c23d31c38cfb581051da3}{%
+           family={Suárez-Orozco},
+           familyi={S\bibinithyphendelim O\bibinitperiod},
+           given={Marcelo\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=2759d4607246823df79b86af667756e4}{%
+           family={Suárez-Orozco},
+           familyi={S\bibinithyphendelim O\bibinitperiod},
+           given={Carola},
+           giveni={C\bibinitperiod}}}%
+        {{hash=5dbc426db311314c95280dd9b9947e10}{%
+           family={Qin-Hilliard},
+           familyi={Q\bibinithyphendelim H\bibinitperiod},
+           given={Desirée},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Routledge}%
+      }
+      \strng{namehash}{242daef95ff44513af3c532c366cfb18}
+      \strng{fullhash}{242daef95ff44513af3c532c366cfb18}
+      \strng{fullhashraw}{242daef95ff44513af3c532c366cfb18}
+      \strng{bibnamehash}{242daef95ff44513af3c532c366cfb18}
+      \strng{authorbibnamehash}{242daef95ff44513af3c532c366cfb18}
+      \strng{authornamehash}{242daef95ff44513af3c532c366cfb18}
+      \strng{authorfullhash}{242daef95ff44513af3c532c366cfb18}
+      \strng{authorfullhashraw}{242daef95ff44513af3c532c366cfb18}
+      \strng{bookauthorbibnamehash}{5f012dc4ff5bfc1a764eb45d80df607b}
+      \strng{bookauthornamehash}{37c654ca60f05184e77a99e1827fa99d}
+      \strng{bookauthorfullhash}{5f012dc4ff5bfc1a764eb45d80df607b}
+      \strng{bookauthorfullhashraw}{5f012dc4ff5bfc1a764eb45d80df607b}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{booktitle}{Interdisciplinary {{Perspectives}} on the {{New Immigration}}}
+      \field{day}{12}
+      \field{edition}{1}
+      \field{isbn}{978-1-315-05421-6}
+      \field{langid}{english}
+      \field{month}{1}
+      \field{shorttitle}{Optimism and {{Achievement}}}
+      \field{title}{Optimism and {{Achievement}}: {{The Educational Performance}} of {{Immigrant Youth}}*}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{83\bibrangedash 101}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.4324/9781315054216-4
+      \endverb
+      \verb{urlraw}
+      \verb https://www.taylorfrancis.com/books/9781315054216/chapters/10.4324/9781315054216-4
+      \endverb
+      \verb{url}
+      \verb https://www.taylorfrancis.com/books/9781315054216/chapters/10.4324/9781315054216-4
+      \endverb
+    \endentry
+    \entry{kim_race_2024}{misc}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=22f004ba2a2fb15ca2272345a67a8156}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={J.\bibnamedelimi H.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=560a8999aa5ea88043002c4cb0c8ea47}{%
+           family={Claudia},
+           familyi={C\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b34c3c1161c484ebb0bd152b415359db}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=82e8ab07fc306c6f30e1097df0ab569d}{%
+           family={Swirksy},
+           familyi={S\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en-US}%
+      }
+      \strng{namehash}{2c4ca577e605587134eddf465f1a9c71}
+      \strng{fullhash}{7d64e245da54ac782c48288a8fba51be}
+      \strng{fullhashraw}{7d64e245da54ac782c48288a8fba51be}
+      \strng{bibnamehash}{7d64e245da54ac782c48288a8fba51be}
+      \strng{authorbibnamehash}{7d64e245da54ac782c48288a8fba51be}
+      \strng{authornamehash}{2c4ca577e605587134eddf465f1a9c71}
+      \strng{authorfullhash}{7d64e245da54ac782c48288a8fba51be}
+      \strng{authorfullhashraw}{7d64e245da54ac782c48288a8fba51be}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{journaltitle}{Race and Ethnicity in Higher Education}
+      \field{shorttitle}{Race and {Ethnicity} in {Higher} {Education}}
+      \field{title}{Race and {Ethnicity} in {Higher} {Education}: 2024 {Status} {Report}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb Snapshot:/home/cframecollisions/Zotero/storage/HT5TMGJC/race-and-ethnicity-in-higher-education-2024-status-report.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.equityinhighered.org/resources/report-downloads/race-and-ethnicity-in-higher-education-2024-status-report/
+      \endverb
+      \verb{url}
+      \verb https://www.equityinhighered.org/resources/report-downloads/race-and-ethnicity-in-higher-education-2024-status-report/
+      \endverb
+    \endentry
+    \entry{king_examination_2011}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db89c2e11c3d4ea8497b9cdf73496152}{%
+           family={King},
+           familyi={K\bibinitperiod},
+           given={LaShawn},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{fullhash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{fullhashraw}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{bibnamehash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{authorbibnamehash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{authornamehash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{authorfullhash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{authorfullhashraw}{db89c2e11c3d4ea8497b9cdf73496152}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Theses and Dissertations}
+      \field{month}{1}
+      \field{title}{An {Examination} of the {Influence} of {School} {Discipline}, {Race}/{Ethnicity}, and {Gender} on {Students}' {Attitudes} {Toward} {School}}
+      \field{year}{2011}
+      \verb{file}
+      \verb text/html Attachment:/home/cframecollisions/Zotero/storage/VL8WK73A/828.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://scholarcommons.sc.edu/etd/828
+      \endverb
+      \verb{url}
+      \verb https://scholarcommons.sc.edu/etd/828
+      \endverb
+    \endentry
+    \entry{kozol_savage_1991}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=bd2b49386520586477bdf7d66108bbc9}{%
+           family={Kozol},
+           familyi={K\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{location}{1}{%
+        {Grand Haven, MI}%
+      }
+      \list{publisher}{1}{%
+        {Brilliance Corp}%
+      }
+      \strng{namehash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{fullhash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{fullhashraw}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{bibnamehash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{authorbibnamehash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{authornamehash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{authorfullhash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{authorfullhashraw}{bd2b49386520586477bdf7d66108bbc9}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{isbn}{978-1-56100-086-9}
+      \field{note}{OCLC: 24821565}
+      \field{shorttitle}{Savage inequalities}
+      \field{title}{Savage {Inequalities}}
+      \field{year}{1991}
+    \endentry
+    \entry{lurie_mechanisms_2021}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=f35d3686395b605367af221cb02fd519}{%
+           family={Lurie},
+           familyi={L\bibinitperiod},
+           given={Lucy\bibnamedelima A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e76bf6be9305c871137d8eadda591f75}{%
+           family={Hagen},
+           familyi={H\bibinitperiod},
+           given={McKenzie\bibnamedelima P.},
+           giveni={M\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=59570863e50be79a84ee76740039611f}{%
+           family={McLaughlin},
+           familyi={M\bibinitperiod},
+           given={Katie\bibnamedelima A.},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab05f1ec1f50a5791ca2769f0196840d}{%
+           family={Sheridan},
+           familyi={S\bibinitperiod},
+           given={Margaret\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0a6b9311fe7e080600add6006d666efc}{%
+           family={Meltzoff},
+           familyi={M\bibinitperiod},
+           given={Andrew\bibnamedelima N.},
+           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=208273b8ffa9661acfb2c7eaf7692f0a}{%
+           family={Rosen},
+           familyi={R\bibinitperiod},
+           given={Maya\bibnamedelima L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{38205b57d6366a43a110df5b51efea5b}
+      \strng{fullhash}{a8831cd52c2f808bafe77a1976456582}
+      \strng{fullhashraw}{a8831cd52c2f808bafe77a1976456582}
+      \strng{bibnamehash}{a8831cd52c2f808bafe77a1976456582}
+      \strng{authorbibnamehash}{a8831cd52c2f808bafe77a1976456582}
+      \strng{authornamehash}{38205b57d6366a43a110df5b51efea5b}
+      \strng{authorfullhash}{a8831cd52c2f808bafe77a1976456582}
+      \strng{authorfullhashraw}{a8831cd52c2f808bafe77a1976456582}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{08852014}
+      \field{journaltitle}{Cognitive Development}
+      \field{month}{4}
+      \field{shorttitle}{Mechanisms linking socioeconomic status and academic achievement in early childhood}
+      \field{title}{Mechanisms linking socioeconomic status and academic achievement in early childhood: {Cognitive} stimulation and language}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{58}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \field{pages}{101045}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.cogdev.2021.101045
+      \endverb
+      \verb{urlraw}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S088520142100040X
+      \endverb
+      \verb{url}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S088520142100040X
+      \endverb
+    \endentry
+    \entry{maralaniGEDCollegeAge2011}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fda0934cf9f012521bb9176f36c75805}{%
+           family={Maralani},
+           familyi={M\bibinitperiod},
+           given={Vida},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{fullhash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{fullhashraw}{fda0934cf9f012521bb9176f36c75805}
+      \strng{bibnamehash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{authorbibnamehash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{authornamehash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{authorfullhash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{authorfullhashraw}{fda0934cf9f012521bb9176f36c75805}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Age patterns of secondary certification and college entry differ in complex and surprising ways for traditional graduates and GED recipients. Although GED recipients are less likely to enter college in their late teens, they catch up to traditional graduates in their 20s. Results show that adjusting for differences in the age trajectories of school continuation accounts for a substantial portion of the differences observed between the two groups. Important differences remain, however, in the type of college attended and the likelihood of college entry before age 21. Nonetheless, more GED recipients enroll in college than previous studies have suggested, and this interest in college identifies a useful place for policy to intervene to encourage school continuation for this group.}
+      \field{day}{1}
+      \field{eprinttype}{pubmed}
+      \field{issn}{0002-8312}
+      \field{journaltitle}{American educational research journal}
+      \field{month}{9}
+      \field{number}{5}
+      \field{shortjournal}{Am Educ Res J}
+      \field{shorttitle}{From {{GED}} to {{College}}}
+      \field{title}{From {{GED}} to {{College}}: {{Age Trajectories}} of {{Nontraditional Educational Paths}}}
+      \field{urlday}{16}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{volume}{48}
+      \field{year}{2011}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{1058\bibrangedash 1090}
+      \range{pages}{33}
+      \verb{doi}
+      \verb 10.3102/0002831211405836
+      \endverb
+      \verb{eprint}
+      \verb 26120141
+      \endverb
+      \verb{file}
+      \verb /home/cframecollisions/Zotero/storage/VGG96ZU6/Maralani - 2011 - From GED to College Age Trajectories of Nontraditional Educational Paths.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://pmc.ncbi.nlm.nih.gov/articles/PMC4479155/
+      \endverb
+      \verb{url}
+      \verb https://pmc.ncbi.nlm.nih.gov/articles/PMC4479155/
+      \endverb
+    \endentry
+    \entry{national_center_for_education_statistics_concentration_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0e23b40466d0b2e34b60b5c7b8dfa2cc}{%
+           family={{National Center for Education Statistics}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{fullhash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{fullhashraw}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{bibnamehash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{authorbibnamehash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{authornamehash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{authorfullhash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{authorfullhashraw}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Presents text and figures that describe statistical findings on an education-related topic.}
+      \field{title}{Concentration of {Public} {School} {Students} {Eligible} for {Free} or {Reduced}-{Price} {Lunch}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb Snapshot:/home/cframecollisions/Zotero/storage/9MZFGIJP/clb.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://nces.ed.gov/programs/coe/indicator/clb
+      \endverb
+      \verb{url}
+      \verb https://nces.ed.gov/programs/coe/indicator/clb
+      \endverb
+    \endentry
+    \entry{oakes_multiplying_1990}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=78ef41c6c69271d8acd36d14bd45472a}{%
+           family={Oakes},
+           familyi={O\bibinitperiod},
+           given={Jeannie},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Santa Monica, Calif}%
+      }
+      \list{publisher}{1}{%
+        {Rand}%
+      }
+      \strng{namehash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{fullhash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{fullhashraw}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{bibnamehash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{authorbibnamehash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{authornamehash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{authorfullhash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{authorfullhashraw}{78ef41c6c69271d8acd36d14bd45472a}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{isbn}{978-0-8330-1080-3}
+      \field{shorttitle}{Multiplying inequalities}
+      \field{title}{Multiplying inequalities: the effects of race, social class, and tracking on opportunities to learn mathematics and science}
+      \field{year}{1990}
+    \endentry
+    \entry{noauthor_nlsy97_nodate}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=518146468e4b5f112b6721dcafd0641c}{%
+           family={Labor\bibnamedelima Statistics},
+           familyi={L\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={Bureau},
+           giveni={B\bibinitperiod},
+           givenun=0,
+           prefix={of},
+           prefixi={o\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{fullhash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{fullhashraw}{518146468e4b5f112b6721dcafd0641c}
+      \strng{bibnamehash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{authorbibnamehash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{authornamehash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{authorfullhash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{authorfullhashraw}{518146468e4b5f112b6721dcafd0641c}
+      \field{sortinit}{o}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{NLSY97 Data Overview}
+      \field{title}{{NLSY97} {Data} {Overview}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb Snapshot:/home/cframecollisions/Zotero/storage/ELCYWD2B/nlsy97.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.bls.gov/nls/nlsy97.htm
+      \endverb
+      \verb{url}
+      \verb https://www.bls.gov/nls/nlsy97.htm
+      \endverb
+    \endentry
+    \entry{pearman_collective_2022}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3dad3c5dbabaaaf74299d9c462610b21}{%
+           family={Pearman},
+           familyi={P\bibinitperiod},
+           given={Francis\bibnamedelima A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{fullhash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{fullhashraw}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{bibnamehash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{authorbibnamehash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{authornamehash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{authorfullhash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{authorfullhashraw}{3dad3c5dbabaaaf74299d9c462610b21}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1867-1748, 1867-1756}
+      \field{journaltitle}{Race and Social Problems}
+      \field{month}{12}
+      \field{number}{4}
+      \field{title}{Collective {Racial} {Bias} and the {Black}-{White} {Test} {Score} {Gap}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{14}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \field{pages}{283\bibrangedash 292}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1007/s12552-021-09347-y
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/10.1007/s12552-021-09347-y
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/10.1007/s12552-021-09347-y
+      \endverb
+    \endentry
+    \entry{portes_new_1993}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f56f7ee5c44c2e5b65a309276faa7258}{%
+           family={Portes},
+           familyi={P\bibinitperiod},
+           given={Alejandro},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f18ed0379542e330dab8ec3d169b83ee}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Min},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{fullhash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{fullhashraw}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{bibnamehash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{authorbibnamehash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{authornamehash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{authorfullhash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{authorfullhashraw}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Post-1965 immigration to the United States has given rise to a vigorous literature focused on adult newcomers. There is, however, a growing new second generation whose prospects of adaptation cannot be gleaned from the experience of their parents or from that of children of European immigrants arriving at the turn of the century. We present data on the contemporary second generation and review the challenges that it confronts in seeking adaptation to American society. The concept of segmented assimilation is introduced to describe the diverse possible outcomes of this process of adaptation. The concept of modes of incorporation is used for developing a typology of vulnerability and resources affecting such outcomes. Empirical case studies illustrate the theory and highlight consequences of the different contextual situations facing today's second generation.}
+      \field{issn}{0002-7162, 1552-3349}
+      \field{journaltitle}{The ANNALS of the American Academy of Political and Social Science}
+      \field{month}{11}
+      \field{number}{1}
+      \field{shorttitle}{The {New} {Second} {Generation}}
+      \field{title}{The {New} {Second} {Generation}: {Segmented} {Assimilation} and its {Variants}}
+      \field{urlday}{2}
+      \field{urlmonth}{11}
+      \field{urlyear}{2025}
+      \field{volume}{530}
+      \field{year}{1993}
+      \field{urldateera}{ce}
+      \field{pages}{74\bibrangedash 96}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1177/0002716293530001006
+      \endverb
+      \verb{urlraw}
+      \verb https://journals.sagepub.com/doi/10.1177/0002716293530001006
+      \endverb
+      \verb{url}
+      \verb https://journals.sagepub.com/doi/10.1177/0002716293530001006
+      \endverb
+    \endentry
+    \entry{reed_educational_nodate}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cf8bebdfde17ba6a360e05016711e8d6}{%
+           family={Reed},
+           familyi={R\bibinitperiod},
+           given={Deborah},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{fullhash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{fullhashraw}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{bibnamehash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{authorbibnamehash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{authornamehash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{authorfullhash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{authorfullhashraw}{cf8bebdfde17ba6a360e05016711e8d6}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Educational {Resources} and {Outcomes} in {California}, by {Race} and {Ethnicity}}
+      \field{year}{2005}
+      \verb{file}
+      \verb PDF:/home/cframecollisions/Zotero/storage/GWD6YDY5/Reed - Educational Resources and Outcomes in California, by Race and Ethnicity.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{zajacova_relationship_2018}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=b6a9c20863b4bccd2d3f5389a40fd070}{%
+           family={Zajacova},
+           familyi={Z\bibinitperiod},
+           given={Anna},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9977907c5e16d0017de7bb8f95397d06}{%
+           family={Lawrence},
+           familyi={L\bibinitperiod},
+           given={Elizabeth\bibnamedelima M.},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{fullhash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{fullhashraw}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{bibnamehash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{authorbibnamehash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{authornamehash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{authorfullhash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{authorfullhashraw}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{0163-7525, 1545-2093}
+      \field{journaltitle}{Annual Review of Public Health}
+      \field{month}{4}
+      \field{number}{1}
+      \field{shorttitle}{The {Relationship} {Between} {Education} and {Health}}
+      \field{title}{The {Relationship} {Between} {Education} and {Health}: {Reducing} {Disparities} {Through} a {Contextual} {Approach}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{39}
+      \field{year}{2018}
+      \field{urldateera}{ce}
+      \field{pages}{273\bibrangedash 289}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1146/annurev-publhealth-031816-044628
+      \endverb
+      \verb{file}
+      \verb Full Text:/home/cframecollisions/Zotero/storage/VLFJXXG7/Zajacova and Lawrence - 2018 - The Relationship Between Education and Health Reducing Disparities Through a Contextual Approach.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.annualreviews.org/content/journals/10.1146/annurev-publhealth-031816-044628
+      \endverb
+      \verb{url}
+      \verb https://www.annualreviews.org/content/journals/10.1146/annurev-publhealth-031816-044628
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{afghari_contrasting_2019}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=656f74553884cb2fe9e9ed3b2e66f0cf}{%
+           family={Afghari},
+           familyi={A\bibinitperiod},
+           given={Amir\bibnamedelima Pooyan},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c8d8fa70b85a0ed916bf5da8a370398e}{%
+           family={Washington},
+           familyi={W\bibinitperiod},
+           given={Simon},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a79d5374d4b756fc478ec0cdeb38d875}{%
+           family={Prato},
+           familyi={P\bibinitperiod},
+           given={Carlo},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=216568c98edbe9f4fdbbd3fde99104ab}{%
+           family={Haque},
+           familyi={H\bibinitperiod},
+           given={Md\bibnamedelima Mazharul},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{002a1f9e6721a0fc82dd79660c1b3843}
+      \strng{fullhash}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \strng{fullhashraw}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \strng{bibnamehash}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \strng{authorbibnamehash}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \strng{authornamehash}{002a1f9e6721a0fc82dd79660c1b3843}
+      \strng{authorfullhash}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \strng{authorfullhashraw}{0f0913355d15508b52c71bbcc1c3c7ca}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{22136657}
+      \field{journaltitle}{Analytic Methods in Accident Research}
+      \field{month}{12}
+      \field{title}{Contrasting case-wise deletion with multiple imputation and latent variable approaches to dealing with missing observations in count regression models}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{24}
+      \field{year}{2019}
+      \field{urldateera}{ce}
+      \field{pages}{100104}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.amar.2019.100104
+      \endverb
+      \verb{urlraw}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S2213665719300491
+      \endverb
+      \verb{url}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S2213665719300491
+      \endverb
+    \endentry
+    \entry{assari_parental_2018}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=802aa94a2e01766e2cf9afc025e19443}{%
+           family={Assari},
+           familyi={A\bibinitperiod},
+           given={Shervin},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Multidisciplinary Digital Publishing Institute}%
+      }
+      \strng{namehash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{fullhash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{fullhashraw}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{bibnamehash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{authorbibnamehash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{authornamehash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{authorfullhash}{802aa94a2e01766e2cf9afc025e19443}
+      \strng{authorfullhashraw}{802aa94a2e01766e2cf9afc025e19443}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Background. The Minorities’ Diminished Return theory suggests that education attainment and other socioeconomic resources have smaller effects on the health and well-being of African Americans and other racial and ethnic minorities compared to Whites. Racial and ethnic differences in the processes involved with educational upward mobility may contribute to the diminished returns of education attainment for African Americans compared to Whites. Aim: This study compared African Americans and non-Hispanic Whites for the effect of parental education attainment on educational upward mobility and explored gender differences in these effects. Methods. The National Survey of American Life (NSAL 2003) is a nationally representative survey of American adults. Participants included 891 non-Hispanic White and 3570 African American adults. Gender, race/ethnicity, age, highest parental education attainment, and respondents’ educational attainment were measured. Data were analyzed using linear regression models. Results. Overall, higher parental education attainment was associated with higher educational upward mobility (b = 0.34, p {<} 0.001), however, this boosting effect was significantly smaller for African Americans compared to Whites (b = −0.13, p = 0.003). Our further analysis showed that race by parental education attainment can be found for females (b = −0.14, p = 0.013) but not males (p {>} 0.05). Conclusion. African American females are at a disadvantage compared to White females regarding the effect of parental education attainment on their educational upward mobility, a phenomenon which could not be observed when comparing African American and White males. These results advocate for taking intersectionality frameworks to study the effects of race, gender, and class in the US.}
+      \field{issn}{2076-328X}
+      \field{journaltitle}{Behavioral Sciences}
+      \field{month}{11}
+      \field{note}{Number: 11}
+      \field{number}{11}
+      \field{title}{Parental {Education} {Attainment} and {Educational} {Upward} {Mobility}; {Role} of {Race} and {Gender}}
+      \field{urlday}{8}
+      \field{urlmonth}{5}
+      \field{urlyear}{2025}
+      \field{volume}{8}
+      \field{year}{2018}
+      \field{urldateera}{ce}
+      \field{pages}{107}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/bs8110107
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/cframecollisions/Zotero/storage/UM6RP4NB/Assari - 2018 - Parental Education Attainment and Educational Upward Mobility\; Role of Race and Gender.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2076-328X/8/11/107
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2076-328X/8/11/107
+      \endverb
+      \keyw{African Americans,educational mobility,racism,social mobility,socioeconomic mobility,socioeconomic status (SES)}
+    \endentry
+    \entry{bottiani_multilevel_2017}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=36e67da9259d2fd5df12df81047a5e7b}{%
+           family={Bottiani},
+           familyi={B\bibinitperiod},
+           given={Jessika\bibnamedelima H.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=beed01309afae6a1ac0dc7d3ca14bf6e}{%
+           family={Bradshaw},
+           familyi={B\bibinitperiod},
+           given={Catherine\bibnamedelima P.},
+           giveni={C\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=51670916458a9061ec9c2ce085d6e2ff}{%
+           family={Mendelson},
+           familyi={M\bibinitperiod},
+           given={Tamar},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{598a66ddfd6bcde36c33c7abcc4f30b9}
+      \strng{fullhash}{155429362c6d9f208992aa50b65fd2cf}
+      \strng{fullhashraw}{155429362c6d9f208992aa50b65fd2cf}
+      \strng{bibnamehash}{155429362c6d9f208992aa50b65fd2cf}
+      \strng{authorbibnamehash}{155429362c6d9f208992aa50b65fd2cf}
+      \strng{authornamehash}{598a66ddfd6bcde36c33c7abcc4f30b9}
+      \strng{authorfullhash}{155429362c6d9f208992aa50b65fd2cf}
+      \strng{authorfullhashraw}{155429362c6d9f208992aa50b65fd2cf}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{1939-2176, 0022-0663}
+      \field{journaltitle}{Journal of Educational Psychology}
+      \field{month}{5}
+      \field{number}{4}
+      \field{shorttitle}{A multilevel examination of racial disparities in high school discipline}
+      \field{title}{A multilevel examination of racial disparities in high school discipline: {Black} and white adolescents’ perceived equity, school belonging, and adjustment problems.}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{109}
+      \field{year}{2017}
+      \field{urldateera}{ce}
+      \field{pages}{532\bibrangedash 545}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1037/edu0000155
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.apa.org/doi/10.1037/edu0000155
+      \endverb
+      \verb{url}
+      \verb https://doi.apa.org/doi/10.1037/edu0000155
+      \endverb
+    \endentry
+    \entry{buuren_flexible_2021}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4c5742dea00885b0aa447b833696d174}{%
+           family={Buuren},
+           familyi={B\bibinitperiod},
+           given={Stef\bibnamedelima van},
+           giveni={S\bibinitperiod\bibinitdelim v\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{location}{1}{%
+        {Boca Raton}%
+      }
+      \list{publisher}{1}{%
+        {Chapman \& Hall/CRC}%
+      }
+      \strng{namehash}{4c5742dea00885b0aa447b833696d174}
+      \strng{fullhash}{4c5742dea00885b0aa447b833696d174}
+      \strng{fullhashraw}{4c5742dea00885b0aa447b833696d174}
+      \strng{bibnamehash}{4c5742dea00885b0aa447b833696d174}
+      \strng{authorbibnamehash}{4c5742dea00885b0aa447b833696d174}
+      \strng{authornamehash}{4c5742dea00885b0aa447b833696d174}
+      \strng{authorfullhash}{4c5742dea00885b0aa447b833696d174}
+      \strng{authorfullhashraw}{4c5742dea00885b0aa447b833696d174}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Second edition}
+      \field{isbn}{978-1-032-17863-9}
+      \field{series}{Chapman \& {Hall}/{CRC} interdisciplinary statistics series}
+      \field{title}{Flexible imputation of missing data}
+      \field{year}{2021}
+    \endentry
+    \entry{condron_disparities_2003}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=3fb9b8afcc83881a754ec2552c47aab3}{%
+           family={Condron},
+           familyi={C\bibinitperiod},
+           given={Dennis\bibnamedelima J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4fb3d5a936a42523a1f64e627a53aef4}{%
+           family={Roscigno},
+           familyi={R\bibinitperiod},
+           given={Vincent\bibnamedelima J.},
+           giveni={V\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{fullhash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{fullhashraw}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{bibnamehash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{authorbibnamehash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{authornamehash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{authorfullhash}{f37a37cf6a463e5d298e8737da6f93d1}
+      \strng{authorfullhashraw}{f37a37cf6a463e5d298e8737da6f93d1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{00380407}
+      \field{journaltitle}{Sociology of Education}
+      \field{month}{1}
+      \field{number}{1}
+      \field{shorttitle}{Disparities within}
+      \field{title}{Disparities within: {Unequal} {Spending} and {Achievement} in an {Urban} {School} {District}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{76}
+      \field{year}{2003}
+      \field{urldateera}{ce}
+      \field{pages}{18}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.2307/3090259
+      \endverb
+      \verb{urlraw}
+      \verb https://www.jstor.org/stable/3090259?origin=crossref
+      \endverb
+      \verb{url}
+      \verb https://www.jstor.org/stable/3090259?origin=crossref
+      \endverb
+    \endentry
+    \entry{conley_you_2019}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2000b5bfc76bc86aaa0e23f3deb7d62d}{%
+           family={Conley},
+           familyi={C\bibinitperiod},
+           given={Dalton},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{location}{1}{%
+        {New York London}%
+      }
+      \list{publisher}{1}{%
+        {W.W. Norton}%
+      }
+      \strng{namehash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{fullhash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{fullhashraw}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{bibnamehash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{authorbibnamehash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{authornamehash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{authorfullhash}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \strng{authorfullhashraw}{2000b5bfc76bc86aaa0e23f3deb7d62d}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{edition}{Sixth edition}
+      \field{isbn}{978-0-393-67417-0}
+      \field{shorttitle}{You may ask yourself}
+      \field{title}{You may ask yourself: an introduction to thinking like a sociologist}
+      \field{year}{2019}
+    \endentry
+    \entry{crenshawDemarginalizingIntersectionRace1989}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=844bed368c0f9e210a983ceb0cc77ef0}{%
+           family={Crenshaw},
+           familyi={C\bibinitperiod},
+           given={Kimberle},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{fullhash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{fullhashraw}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{bibnamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorbibnamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authornamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorfullhash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorfullhashraw}{844bed368c0f9e210a983ceb0cc77ef0}
+      \field{extraname}{1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{number}{1}
+      \field{title}{Demarginalizing the {{Intersection}} of {{Race}} and {{Sex}}: {{A Black Feminist Critique}} of {{Antidiscrimination Doctrine}}, {{Feminist Theory}} and {{Antiracist Politics}}}
+      \field{volume}{1989}
+      \field{year}{1989}
+      \field{dateera}{ce}
+      \verb{file}
+      \verb /home/cframecollisions/Zotero/storage/SJMITZG5/Crenshaw - 1989 - Demarginalizing the Intersection of Race and Sex A Black Feminist Critique of Antidiscrimination Do.pdf
+      \endverb
+    \endentry
+    \entry{crenshawMappingMarginsIntersectionality1991}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=844bed368c0f9e210a983ceb0cc77ef0}{%
+           family={Crenshaw},
+           familyi={C\bibinitperiod},
+           given={Kimberle},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Stanford Law Review}%
+      }
+      \strng{namehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{fullhash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{fullhashraw}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{bibnamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorbibnamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authornamehash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorfullhash}{844bed368c0f9e210a983ceb0cc77ef0}
+      \strng{authorfullhashraw}{844bed368c0f9e210a983ceb0cc77ef0}
+      \field{extraname}{2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{eprinttype}{jstor}
+      \field{issn}{0038-9765}
+      \field{journaltitle}{Stanford Law Review}
+      \field{number}{6}
+      \field{shorttitle}{Mapping the {{Margins}}}
+      \field{title}{Mapping the {{Margins}}: {{Intersectionality}}, {{Identity Politics}}, and {{Violence}} against {{Women}} of {{Color}}}
+      \field{urlday}{2}
+      \field{urlmonth}{11}
+      \field{urlyear}{2025}
+      \field{volume}{43}
+      \field{year}{1991}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{1241\bibrangedash 1299}
+      \range{pages}{59}
+      \verb{doi}
+      \verb 10.2307/1229039
+      \endverb
+      \verb{eprint}
+      \verb 1229039
+      \endverb
+      \verb{file}
+      \verb /home/cframecollisions/Zotero/storage/7I92F2UJ/Crenshaw - 1991 - Mapping the Margins Intersectionality, Identity Politics, and Violence against Women of Color.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.jstor.org/stable/1229039
+      \endverb
+      \verb{url}
+      \verb https://www.jstor.org/stable/1229039
+      \endverb
+    \endentry
+    \entry{del_toro_when_2024}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=fd080bbb56746534f974082255b3b0e9}{%
+           family={Del\bibnamedelima Toro},
+           familyi={D\bibinitperiod\bibinitdelim T\bibinitperiod},
+           given={Juan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd4a3913bffad0009e09d31a11278c40}{%
+           family={Legette},
+           familyi={L\bibinitperiod},
+           given={Kamilah},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0b13e2399284c2c738a16a4e09c2378f}{%
+           family={Christophe},
+           familyi={C\bibinitperiod},
+           given={N.\bibnamedelimi Keita},
+           giveni={N\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=beeb847e6e06efa4181049a1074540ea}{%
+           family={Pasco},
+           familyi={P\bibinitperiod},
+           given={Michelle},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8ecb5f73a9c99aebc52c8c76e5e73f7}{%
+           family={Miller-Cotto},
+           familyi={M\bibinithyphendelim C\bibinitperiod},
+           given={Dana},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a850ef1447447b0802bacdbab11ce3f4}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Ming-Te},
+           giveni={M\bibinithyphendelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{3da181668e6eb7e33a4c6b6f1bd3e945}
+      \strng{fullhash}{0f732df0b3cc5d154c7187458fe77f2e}
+      \strng{fullhashraw}{0f732df0b3cc5d154c7187458fe77f2e}
+      \strng{bibnamehash}{0f732df0b3cc5d154c7187458fe77f2e}
+      \strng{authorbibnamehash}{0f732df0b3cc5d154c7187458fe77f2e}
+      \strng{authornamehash}{3da181668e6eb7e33a4c6b6f1bd3e945}
+      \strng{authorfullhash}{0f732df0b3cc5d154c7187458fe77f2e}
+      \strng{authorfullhashraw}{0f732df0b3cc5d154c7187458fe77f2e}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{1939-0599, 0012-1649}
+      \field{journaltitle}{Developmental Psychology}
+      \field{month}{12}
+      \field{number}{12}
+      \field{shorttitle}{When ethnic–racial discrimination from math teachers spills over and predicts the math adjustment of nondiscriminated adolescents}
+      \field{title}{When ethnic–racial discrimination from math teachers spills over and predicts the math adjustment of nondiscriminated adolescents: {The} mediating role of math classroom climate perceptions.}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{60}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \field{pages}{2242\bibrangedash 2257}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1037/dev0001833
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.apa.org/doi/10.1037/dev0001833
+      \endverb
+      \verb{url}
+      \verb https://doi.apa.org/doi/10.1037/dev0001833
+      \endverb
+    \endentry
+    \entry{delgado_critical_2020}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ba6cdc6504fea19c099e8021b40f8f8d}{%
+           family={Delgado},
+           familyi={D\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e9d154a0b17eef701460fe5081774e58}{%
+           family={Stefancic},
+           familyi={S\bibinitperiod},
+           given={Jean},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {New York University Press}%
+      }
+      \strng{namehash}{5dddf2819729664c41e669425879efde}
+      \strng{fullhash}{5dddf2819729664c41e669425879efde}
+      \strng{fullhashraw}{5dddf2819729664c41e669425879efde}
+      \strng{bibnamehash}{5dddf2819729664c41e669425879efde}
+      \strng{authorbibnamehash}{5dddf2819729664c41e669425879efde}
+      \strng{authornamehash}{5dddf2819729664c41e669425879efde}
+      \strng{authorfullhash}{5dddf2819729664c41e669425879efde}
+      \strng{authorfullhashraw}{5dddf2819729664c41e669425879efde}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{isbn}{978-1-4798-5139-3}
+      \field{month}{12}
+      \field{shorttitle}{Critical {Race} {Theory} ({Third} {Edition})}
+      \field{title}{Critical {Race} {Theory} ({Third} {Edition}): {An} {Introduction}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2020}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.18574/nyu/9781479851393.001.0001
+      \endverb
+      \verb{urlraw}
+      \verb https://www.degruyter.com/document/doi/10.18574/nyu/9781479851393.001.0001/html
+      \endverb
+      \verb{url}
+      \verb https://www.degruyter.com/document/doi/10.18574/nyu/9781479851393.001.0001/html
+      \endverb
+    \endentry
+    \entry{georgiades_emotional_2013}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=aea71cdf9940f67410d3b6c8d02c9fa0}{%
+           family={Georgiades},
+           familyi={G\bibinitperiod},
+           given={Katholiki},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c45c38d908aff3deb3473006b8db92b0}{%
+           family={Boyle},
+           familyi={B\bibinitperiod},
+           given={Michael\bibnamedelima H.},
+           giveni={M\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=864f5586b007ec9dcf6c108e636e6756}{%
+           family={Fife},
+           familyi={F\bibinitperiod},
+           given={Kelly\bibnamedelima A.},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{03065c4c17425dd5cbcbb0101855f84d}
+      \strng{fullhash}{8ba76153857871551da8dc1cff24d45a}
+      \strng{fullhashraw}{8ba76153857871551da8dc1cff24d45a}
+      \strng{bibnamehash}{8ba76153857871551da8dc1cff24d45a}
+      \strng{authorbibnamehash}{8ba76153857871551da8dc1cff24d45a}
+      \strng{authornamehash}{03065c4c17425dd5cbcbb0101855f84d}
+      \strng{authorfullhash}{8ba76153857871551da8dc1cff24d45a}
+      \strng{authorfullhashraw}{8ba76153857871551da8dc1cff24d45a}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{0047-2891, 1573-6601}
+      \field{journaltitle}{Journal of Youth and Adolescence}
+      \field{month}{9}
+      \field{number}{9}
+      \field{shorttitle}{Emotional and {Behavioral} {Problems} {Among} {Adolescent} {Students}}
+      \field{title}{Emotional and {Behavioral} {Problems} {Among} {Adolescent} {Students}: {The} {Role} of {Immigrant}, {Racial}/{Ethnic} {Congruence} and {Belongingness} in {Schools}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{42}
+      \field{year}{2013}
+      \field{urldateera}{ce}
+      \field{pages}{1473\bibrangedash 1492}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1007/s10964-012-9868-2
+      \endverb
+      \verb{urlraw}
+      \verb http://link.springer.com/10.1007/s10964-012-9868-2
+      \endverb
+      \verb{url}
+      \verb http://link.springer.com/10.1007/s10964-012-9868-2
+      \endverb
+    \endentry
+    \entry{jamshidian_tests_2010}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=046f28d4cf35035786f7a8cd7c1fdbf8}{%
+           family={Jamshidian},
+           familyi={J\bibinitperiod},
+           given={Mortaza},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c51d674d94647fcd724681d12beb8fa}{%
+           family={Jalal},
+           familyi={J\bibinitperiod},
+           given={Siavash},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{fullhash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{fullhashraw}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{bibnamehash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{authorbibnamehash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{authornamehash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{authorfullhash}{46dd5de89bd247e759f97d4b9963f874}
+      \strng{authorfullhashraw}{46dd5de89bd247e759f97d4b9963f874}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Test of homogeneity of covariances (or homoscedasticity) among several groups has many applications in statistical analysis. In the context of incomplete data analysis, tests of homoscedasticity among groups of cases with identical missing data patterns have been proposed to test whether data are missing completely at random (MCAR). These tests of MCAR require large sample sizes n and/or large group sample sizes n i , and they usually fail when applied to nonnormal data. Hawkins (Technometrics 23:105–110, 1981) proposed a test of multivariate normality and homoscedasticity that is an exact test for complete data when n i are small. This paper proposes a modification of this test for complete data to improve its performance, and extends its application to test of homoscedasticity and MCAR when data are multivariate normal and incomplete. Moreover, it is shown that the statistic used in the Hawkins test in conjunction with a nonparametric k -sample test can be used to obtain a nonparametric test of homoscedasticity that works well for both normal and nonnormal data. It is explained how a combination of the proposed normal-theory Hawkins test and the nonparametric test can be employed to test for homoscedasticity, MCAR, and multivariate normality. Simulation studies show that the newly proposed tests generally outperform their existing competitors in terms of Type I error rejection rates. Also, a power study of the proposed tests indicates good power. The proposed methods use appropriate missing data imputations to impute missing data. Methods of multiple imputation are described and one of the methods is employed to confirm the result of our single imputation methods. Examples are provided where multiple imputation enables one to identify a group or groups whose covariance matrices differ from the majority of other groups.}
+      \field{issn}{0033-3123, 1860-0980}
+      \field{journaltitle}{Psychometrika}
+      \field{month}{12}
+      \field{number}{4}
+      \field{title}{Tests of {Homoscedasticity}, {Normality}, and {Missing} {Completely} at {Random} for {Incomplete} {Multivariate} {Data}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{75}
+      \field{year}{2010}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{649\bibrangedash 674}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/s11336-010-9175-3
+      \endverb
+      \verb{urlraw}
+      \verb https://www.cambridge.org/core/product/identifier/S0033312300021232/type/journal_article
+      \endverb
+      \verb{url}
+      \verb https://www.cambridge.org/core/product/identifier/S0033312300021232/type/journal_article
+      \endverb
+    \endentry
+    \entry{jones_benefits_2024}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8c56d5b961896c9098ec25ff84b5c985}{%
+           family={Jones},
+           familyi={J\bibinitperiod},
+           given={Chelsie},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{fullhash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{fullhashraw}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{bibnamehash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{authorbibnamehash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{authornamehash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{authorfullhash}{8c56d5b961896c9098ec25ff84b5c985}
+      \strng{authorfullhashraw}{8c56d5b961896c9098ec25ff84b5c985}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Capstone Projects and Master's Theses}
+      \field{month}{5}
+      \field{title}{Benefits of {Early} {Childhood} {Education} on {Later} {Adult} {Life}}
+      \field{year}{2024}
+      \verb{file}
+      \verb text/html Attachment:/home/cframecollisions/Zotero/storage/RS6Y9UQE/1721.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://digitalcommons.csumb.edu/caps_thes_all/1721
+      \endverb
+      \verb{url}
+      \verb https://digitalcommons.csumb.edu/caps_thes_all/1721
+      \endverb
+    \endentry
+    \entry{kaoOptimismAchievementEducational2022}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9011879a1ce0b6c0401e4e907cddd3a1}{%
+           family={Kao},
+           familyi={K\bibinitperiod},
+           given={Grace},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=138b13bf656b470710fda8cb4c765186}{%
+           family={Tienda},
+           familyi={T\bibinitperiod},
+           given={Marta},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{bookauthor}{3}{}{%
+        {{hash=983635574d8c23d31c38cfb581051da3}{%
+           family={Suárez-Orozco},
+           familyi={S\bibinithyphendelim O\bibinitperiod},
+           given={Marcelo\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=2759d4607246823df79b86af667756e4}{%
+           family={Suárez-Orozco},
+           familyi={S\bibinithyphendelim O\bibinitperiod},
+           given={Carola},
+           giveni={C\bibinitperiod}}}%
+        {{hash=5dbc426db311314c95280dd9b9947e10}{%
+           family={Qin-Hilliard},
+           familyi={Q\bibinithyphendelim H\bibinitperiod},
+           given={Desirée},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Routledge}%
+      }
+      \strng{namehash}{242daef95ff44513af3c532c366cfb18}
+      \strng{fullhash}{242daef95ff44513af3c532c366cfb18}
+      \strng{fullhashraw}{242daef95ff44513af3c532c366cfb18}
+      \strng{bibnamehash}{242daef95ff44513af3c532c366cfb18}
+      \strng{authorbibnamehash}{242daef95ff44513af3c532c366cfb18}
+      \strng{authornamehash}{242daef95ff44513af3c532c366cfb18}
+      \strng{authorfullhash}{242daef95ff44513af3c532c366cfb18}
+      \strng{authorfullhashraw}{242daef95ff44513af3c532c366cfb18}
+      \strng{bookauthorbibnamehash}{5f012dc4ff5bfc1a764eb45d80df607b}
+      \strng{bookauthornamehash}{37c654ca60f05184e77a99e1827fa99d}
+      \strng{bookauthorfullhash}{5f012dc4ff5bfc1a764eb45d80df607b}
+      \strng{bookauthorfullhashraw}{5f012dc4ff5bfc1a764eb45d80df607b}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{booktitle}{Interdisciplinary {{Perspectives}} on the {{New Immigration}}}
+      \field{day}{12}
+      \field{edition}{1}
+      \field{isbn}{978-1-315-05421-6}
+      \field{langid}{english}
+      \field{month}{1}
+      \field{shorttitle}{Optimism and {{Achievement}}}
+      \field{title}{Optimism and {{Achievement}}: {{The Educational Performance}} of {{Immigrant Youth}}*}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{83\bibrangedash 101}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.4324/9781315054216-4
+      \endverb
+      \verb{urlraw}
+      \verb https://www.taylorfrancis.com/books/9781315054216/chapters/10.4324/9781315054216-4
+      \endverb
+      \verb{url}
+      \verb https://www.taylorfrancis.com/books/9781315054216/chapters/10.4324/9781315054216-4
+      \endverb
+    \endentry
+    \entry{kim_race_2024}{misc}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=22f004ba2a2fb15ca2272345a67a8156}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={J.\bibnamedelimi H.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=560a8999aa5ea88043002c4cb0c8ea47}{%
+           family={Claudia},
+           familyi={C\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b34c3c1161c484ebb0bd152b415359db}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=82e8ab07fc306c6f30e1097df0ab569d}{%
+           family={Swirksy},
+           familyi={S\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en-US}%
+      }
+      \strng{namehash}{2c4ca577e605587134eddf465f1a9c71}
+      \strng{fullhash}{7d64e245da54ac782c48288a8fba51be}
+      \strng{fullhashraw}{7d64e245da54ac782c48288a8fba51be}
+      \strng{bibnamehash}{7d64e245da54ac782c48288a8fba51be}
+      \strng{authorbibnamehash}{7d64e245da54ac782c48288a8fba51be}
+      \strng{authornamehash}{2c4ca577e605587134eddf465f1a9c71}
+      \strng{authorfullhash}{7d64e245da54ac782c48288a8fba51be}
+      \strng{authorfullhashraw}{7d64e245da54ac782c48288a8fba51be}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{journaltitle}{Race and Ethnicity in Higher Education}
+      \field{shorttitle}{Race and {Ethnicity} in {Higher} {Education}}
+      \field{title}{Race and {Ethnicity} in {Higher} {Education}: 2024 {Status} {Report}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb Snapshot:/home/cframecollisions/Zotero/storage/HT5TMGJC/race-and-ethnicity-in-higher-education-2024-status-report.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.equityinhighered.org/resources/report-downloads/race-and-ethnicity-in-higher-education-2024-status-report/
+      \endverb
+      \verb{url}
+      \verb https://www.equityinhighered.org/resources/report-downloads/race-and-ethnicity-in-higher-education-2024-status-report/
+      \endverb
+    \endentry
+    \entry{king_examination_2011}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db89c2e11c3d4ea8497b9cdf73496152}{%
+           family={King},
+           familyi={K\bibinitperiod},
+           given={LaShawn},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{fullhash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{fullhashraw}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{bibnamehash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{authorbibnamehash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{authornamehash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{authorfullhash}{db89c2e11c3d4ea8497b9cdf73496152}
+      \strng{authorfullhashraw}{db89c2e11c3d4ea8497b9cdf73496152}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Theses and Dissertations}
+      \field{month}{1}
+      \field{title}{An {Examination} of the {Influence} of {School} {Discipline}, {Race}/{Ethnicity}, and {Gender} on {Students}' {Attitudes} {Toward} {School}}
+      \field{year}{2011}
+      \verb{file}
+      \verb text/html Attachment:/home/cframecollisions/Zotero/storage/VL8WK73A/828.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://scholarcommons.sc.edu/etd/828
+      \endverb
+      \verb{url}
+      \verb https://scholarcommons.sc.edu/etd/828
+      \endverb
+    \endentry
+    \entry{kozol_savage_1991}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=bd2b49386520586477bdf7d66108bbc9}{%
+           family={Kozol},
+           familyi={K\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{location}{1}{%
+        {Grand Haven, MI}%
+      }
+      \list{publisher}{1}{%
+        {Brilliance Corp}%
+      }
+      \strng{namehash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{fullhash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{fullhashraw}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{bibnamehash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{authorbibnamehash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{authornamehash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{authorfullhash}{bd2b49386520586477bdf7d66108bbc9}
+      \strng{authorfullhashraw}{bd2b49386520586477bdf7d66108bbc9}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{isbn}{978-1-56100-086-9}
+      \field{note}{OCLC: 24821565}
+      \field{shorttitle}{Savage inequalities}
+      \field{title}{Savage {Inequalities}}
+      \field{year}{1991}
+    \endentry
+    \entry{lurie_mechanisms_2021}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=f35d3686395b605367af221cb02fd519}{%
+           family={Lurie},
+           familyi={L\bibinitperiod},
+           given={Lucy\bibnamedelima A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e76bf6be9305c871137d8eadda591f75}{%
+           family={Hagen},
+           familyi={H\bibinitperiod},
+           given={McKenzie\bibnamedelima P.},
+           giveni={M\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=59570863e50be79a84ee76740039611f}{%
+           family={McLaughlin},
+           familyi={M\bibinitperiod},
+           given={Katie\bibnamedelima A.},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab05f1ec1f50a5791ca2769f0196840d}{%
+           family={Sheridan},
+           familyi={S\bibinitperiod},
+           given={Margaret\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0a6b9311fe7e080600add6006d666efc}{%
+           family={Meltzoff},
+           familyi={M\bibinitperiod},
+           given={Andrew\bibnamedelima N.},
+           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=208273b8ffa9661acfb2c7eaf7692f0a}{%
+           family={Rosen},
+           familyi={R\bibinitperiod},
+           given={Maya\bibnamedelima L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{38205b57d6366a43a110df5b51efea5b}
+      \strng{fullhash}{a8831cd52c2f808bafe77a1976456582}
+      \strng{fullhashraw}{a8831cd52c2f808bafe77a1976456582}
+      \strng{bibnamehash}{a8831cd52c2f808bafe77a1976456582}
+      \strng{authorbibnamehash}{a8831cd52c2f808bafe77a1976456582}
+      \strng{authornamehash}{38205b57d6366a43a110df5b51efea5b}
+      \strng{authorfullhash}{a8831cd52c2f808bafe77a1976456582}
+      \strng{authorfullhashraw}{a8831cd52c2f808bafe77a1976456582}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{08852014}
+      \field{journaltitle}{Cognitive Development}
+      \field{month}{4}
+      \field{shorttitle}{Mechanisms linking socioeconomic status and academic achievement in early childhood}
+      \field{title}{Mechanisms linking socioeconomic status and academic achievement in early childhood: {Cognitive} stimulation and language}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{58}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \field{pages}{101045}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.cogdev.2021.101045
+      \endverb
+      \verb{urlraw}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S088520142100040X
+      \endverb
+      \verb{url}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S088520142100040X
+      \endverb
+    \endentry
+    \entry{maralaniGEDCollegeAge2011}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fda0934cf9f012521bb9176f36c75805}{%
+           family={Maralani},
+           familyi={M\bibinitperiod},
+           given={Vida},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{fullhash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{fullhashraw}{fda0934cf9f012521bb9176f36c75805}
+      \strng{bibnamehash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{authorbibnamehash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{authornamehash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{authorfullhash}{fda0934cf9f012521bb9176f36c75805}
+      \strng{authorfullhashraw}{fda0934cf9f012521bb9176f36c75805}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Age patterns of secondary certification and college entry differ in complex and surprising ways for traditional graduates and GED recipients. Although GED recipients are less likely to enter college in their late teens, they catch up to traditional graduates in their 20s. Results show that adjusting for differences in the age trajectories of school continuation accounts for a substantial portion of the differences observed between the two groups. Important differences remain, however, in the type of college attended and the likelihood of college entry before age 21. Nonetheless, more GED recipients enroll in college than previous studies have suggested, and this interest in college identifies a useful place for policy to intervene to encourage school continuation for this group.}
+      \field{day}{1}
+      \field{eprinttype}{pubmed}
+      \field{issn}{0002-8312}
+      \field{journaltitle}{American educational research journal}
+      \field{month}{9}
+      \field{number}{5}
+      \field{shortjournal}{Am Educ Res J}
+      \field{shorttitle}{From {{GED}} to {{College}}}
+      \field{title}{From {{GED}} to {{College}}: {{Age Trajectories}} of {{Nontraditional Educational Paths}}}
+      \field{urlday}{16}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{volume}{48}
+      \field{year}{2011}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{1058\bibrangedash 1090}
+      \range{pages}{33}
+      \verb{doi}
+      \verb 10.3102/0002831211405836
+      \endverb
+      \verb{eprint}
+      \verb 26120141
+      \endverb
+      \verb{file}
+      \verb /home/cframecollisions/Zotero/storage/VGG96ZU6/Maralani - 2011 - From GED to College Age Trajectories of Nontraditional Educational Paths.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://pmc.ncbi.nlm.nih.gov/articles/PMC4479155/
+      \endverb
+      \verb{url}
+      \verb https://pmc.ncbi.nlm.nih.gov/articles/PMC4479155/
+      \endverb
+    \endentry
+    \entry{national_center_for_education_statistics_concentration_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0e23b40466d0b2e34b60b5c7b8dfa2cc}{%
+           family={{National Center for Education Statistics}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{fullhash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{fullhashraw}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{bibnamehash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{authorbibnamehash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{authornamehash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{authorfullhash}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \strng{authorfullhashraw}{0e23b40466d0b2e34b60b5c7b8dfa2cc}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Presents text and figures that describe statistical findings on an education-related topic.}
+      \field{title}{Concentration of {Public} {School} {Students} {Eligible} for {Free} or {Reduced}-{Price} {Lunch}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb Snapshot:/home/cframecollisions/Zotero/storage/9MZFGIJP/clb.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://nces.ed.gov/programs/coe/indicator/clb
+      \endverb
+      \verb{url}
+      \verb https://nces.ed.gov/programs/coe/indicator/clb
+      \endverb
+    \endentry
+    \entry{oakes_multiplying_1990}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=78ef41c6c69271d8acd36d14bd45472a}{%
+           family={Oakes},
+           familyi={O\bibinitperiod},
+           given={Jeannie},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Santa Monica, Calif}%
+      }
+      \list{publisher}{1}{%
+        {Rand}%
+      }
+      \strng{namehash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{fullhash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{fullhashraw}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{bibnamehash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{authorbibnamehash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{authornamehash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{authorfullhash}{78ef41c6c69271d8acd36d14bd45472a}
+      \strng{authorfullhashraw}{78ef41c6c69271d8acd36d14bd45472a}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{isbn}{978-0-8330-1080-3}
+      \field{shorttitle}{Multiplying inequalities}
+      \field{title}{Multiplying inequalities: the effects of race, social class, and tracking on opportunities to learn mathematics and science}
+      \field{year}{1990}
+    \endentry
+    \entry{noauthor_nlsy97_nodate}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=518146468e4b5f112b6721dcafd0641c}{%
+           family={Labor\bibnamedelima Statistics},
+           familyi={L\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={Bureau},
+           giveni={B\bibinitperiod},
+           givenun=0,
+           prefix={of},
+           prefixi={o\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{fullhash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{fullhashraw}{518146468e4b5f112b6721dcafd0641c}
+      \strng{bibnamehash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{authorbibnamehash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{authornamehash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{authorfullhash}{518146468e4b5f112b6721dcafd0641c}
+      \strng{authorfullhashraw}{518146468e4b5f112b6721dcafd0641c}
+      \field{sortinit}{o}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{NLSY97 Data Overview}
+      \field{title}{{NLSY97} {Data} {Overview}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb Snapshot:/home/cframecollisions/Zotero/storage/ELCYWD2B/nlsy97.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.bls.gov/nls/nlsy97.htm
+      \endverb
+      \verb{url}
+      \verb https://www.bls.gov/nls/nlsy97.htm
+      \endverb
+    \endentry
+    \entry{pearman_collective_2022}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3dad3c5dbabaaaf74299d9c462610b21}{%
+           family={Pearman},
+           familyi={P\bibinitperiod},
+           given={Francis\bibnamedelima A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{fullhash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{fullhashraw}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{bibnamehash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{authorbibnamehash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{authornamehash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{authorfullhash}{3dad3c5dbabaaaf74299d9c462610b21}
+      \strng{authorfullhashraw}{3dad3c5dbabaaaf74299d9c462610b21}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1867-1748, 1867-1756}
+      \field{journaltitle}{Race and Social Problems}
+      \field{month}{12}
+      \field{number}{4}
+      \field{title}{Collective {Racial} {Bias} and the {Black}-{White} {Test} {Score} {Gap}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{14}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \field{pages}{283\bibrangedash 292}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1007/s12552-021-09347-y
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/10.1007/s12552-021-09347-y
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/10.1007/s12552-021-09347-y
+      \endverb
+    \endentry
+    \entry{portes_new_1993}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f56f7ee5c44c2e5b65a309276faa7258}{%
+           family={Portes},
+           familyi={P\bibinitperiod},
+           given={Alejandro},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f18ed0379542e330dab8ec3d169b83ee}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Min},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{fullhash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{fullhashraw}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{bibnamehash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{authorbibnamehash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{authornamehash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{authorfullhash}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \strng{authorfullhashraw}{b3cf157d4642cd2c5ca4f77fc5a77d39}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Post-1965 immigration to the United States has given rise to a vigorous literature focused on adult newcomers. There is, however, a growing new second generation whose prospects of adaptation cannot be gleaned from the experience of their parents or from that of children of European immigrants arriving at the turn of the century. We present data on the contemporary second generation and review the challenges that it confronts in seeking adaptation to American society. The concept of segmented assimilation is introduced to describe the diverse possible outcomes of this process of adaptation. The concept of modes of incorporation is used for developing a typology of vulnerability and resources affecting such outcomes. Empirical case studies illustrate the theory and highlight consequences of the different contextual situations facing today's second generation.}
+      \field{issn}{0002-7162, 1552-3349}
+      \field{journaltitle}{The ANNALS of the American Academy of Political and Social Science}
+      \field{month}{11}
+      \field{number}{1}
+      \field{shorttitle}{The {New} {Second} {Generation}}
+      \field{title}{The {New} {Second} {Generation}: {Segmented} {Assimilation} and its {Variants}}
+      \field{urlday}{2}
+      \field{urlmonth}{11}
+      \field{urlyear}{2025}
+      \field{volume}{530}
+      \field{year}{1993}
+      \field{urldateera}{ce}
+      \field{pages}{74\bibrangedash 96}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1177/0002716293530001006
+      \endverb
+      \verb{urlraw}
+      \verb https://journals.sagepub.com/doi/10.1177/0002716293530001006
+      \endverb
+      \verb{url}
+      \verb https://journals.sagepub.com/doi/10.1177/0002716293530001006
+      \endverb
+    \endentry
+    \entry{reed_educational_nodate}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cf8bebdfde17ba6a360e05016711e8d6}{%
+           family={Reed},
+           familyi={R\bibinitperiod},
+           given={Deborah},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{fullhash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{fullhashraw}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{bibnamehash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{authorbibnamehash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{authornamehash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{authorfullhash}{cf8bebdfde17ba6a360e05016711e8d6}
+      \strng{authorfullhashraw}{cf8bebdfde17ba6a360e05016711e8d6}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Educational {Resources} and {Outcomes} in {California}, by {Race} and {Ethnicity}}
+      \field{year}{2005}
+      \verb{file}
+      \verb PDF:/home/cframecollisions/Zotero/storage/GWD6YDY5/Reed - Educational Resources and Outcomes in California, by Race and Ethnicity.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{zajacova_relationship_2018}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=b6a9c20863b4bccd2d3f5389a40fd070}{%
+           family={Zajacova},
+           familyi={Z\bibinitperiod},
+           given={Anna},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9977907c5e16d0017de7bb8f95397d06}{%
+           family={Lawrence},
+           familyi={L\bibinitperiod},
+           given={Elizabeth\bibnamedelima M.},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{fullhash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{fullhashraw}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{bibnamehash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{authorbibnamehash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{authornamehash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{authorfullhash}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \strng{authorfullhashraw}{857e41dd3179964f4c0a87ff8e02a2f8}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{0163-7525, 1545-2093}
+      \field{journaltitle}{Annual Review of Public Health}
+      \field{month}{4}
+      \field{number}{1}
+      \field{shorttitle}{The {Relationship} {Between} {Education} and {Health}}
+      \field{title}{The {Relationship} {Between} {Education} and {Health}: {Reducing} {Disparities} {Through} a {Contextual} {Approach}}
+      \field{urlday}{14}
+      \field{urlmonth}{2}
+      \field{urlyear}{2026}
+      \field{volume}{39}
+      \field{year}{2018}
+      \field{urldateera}{ce}
+      \field{pages}{273\bibrangedash 289}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1146/annurev-publhealth-031816-044628
+      \endverb
+      \verb{file}
+      \verb Full Text:/home/cframecollisions/Zotero/storage/VLFJXXG7/Zajacova and Lawrence - 2018 - The Relationship Between Education and Health Reducing Disparities Through a Contextual Approach.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.annualreviews.org/content/journals/10.1146/annurev-publhealth-031816-044628
+      \endverb
+      \verb{url}
+      \verb https://www.annualreviews.org/content/journals/10.1146/annurev-publhealth-031816-044628
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
