@@ -1,7 +1,7 @@
 
 project:
   type: website
-  output-dir: webdocs
+  output-dir: docs
   render:
     - index.qmd
     - about.qmd
