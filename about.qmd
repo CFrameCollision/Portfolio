@@ -1,0 +1,95 @@
+
+---
+layout: page
+title: About
+permalink: /about/
+---
+
+# Chris Byrd
+
+**Social Scientist | Transforming Data to Interpersonal Insights**
+
+Washington, United States
+
+[GitHub](https://github.com/CFrameCollision) | 
+[LinkedIn](https://www.linkedin.com/in/christopher-byrd-b83a7a28a/) | 
+[Email](mailto:cframecollision.dev@proton.me) | 
+[Download Résumé](./assets/resume.pdf)
+
+## About Me
+
+I'm a criminology graduate of Whitworth University, exploring the intersection between data and social science. By combining a foundation in empathy with technical proficiency in data analysis, I discover interpersonal insights and areas for positive change. Through the R programming language and Tidyverse ecosystem, I clean and transform chaotic, unstructured data into informative stories.
+
+---
+
+## Professional
+
+### Experience
+
+#### Inventory Control
+**Nordstrom** | Kennewick, WA\
+*November 2026 - Present*
+
+- Reduce shrink by ensuring proper security tagging and RFID implementation for incoming product.
+- Conduct weekly RFID scans and audits to identify discrepancies and verify inventory accuracy.
+- Implemented monthly work safety demonstrations as lead of the store safety committee.
+
+#### Asset Protection Coordinator
+**Nordstrom** | Pittsburgh, PA\
+*September 2026 - November 2026*
+
+- Used APPRISS exception-based reporting to flag potential internal theft, then cross-referenced transaction records with security footage to build cases for escalation to regional investigators.
+- Discovered multiple cases of internal loss by conducting bag checks and stock sweeps.
+- Reviewed store security footage manually and through the use of automated-detection tools.
+- Protected spaces and people by documenting policy violations and maintaining first-aid and CPR skills.
+
+#### Research Assistant
+**Whitworth University** | Spokane, WA\
+*September 2025 – May 2026*
+
+- Analyzed student survey data using PCA and factor analysis to examine student engagement and its relationship to retention.
+- Merged and cleaned longitudinal student survey data in R, covering 900+ responses.
+- Compared imputation methods within Multiple Imputations by Chained Expressions (MICE) to maximize usable data where missing survey followup occurred.
+- Developed path models, OLS regressions, and proportional odds logit regressions.
+
+#### Commission Sales
+**Nordstrom** | Spokane, WA/Pittsburgh, PA\
+*September 2023 – September 2026*
+
+- Provided exceptional service by utilizing Nordstrom’s 5-point selling standards, leading to a high volume of returning customers.
+- Balanced competing customer needs and operational responsibilities in a timely manner.
+
+### Education
+
+#### Whitworth University
+**Criminology**, BA  
+*2021 – 2026*
+
+- Relevant Coursework: Statistical Analysis in Sociology, Social Research, Practicuum.
+- 2026 Department Writing Award for Sociology
+
+### Technical Skills
+
+| Category | Proficiencies |
+| :--- | :--- |
+| Programming | R |
+| Statistical Methods | EFA, ordinal regression, multiple imputation, path modeling, PCA |
+| Data Management | Tidyverse, Excel |
+| Development Tools | Git, GitHub, RStudio, Positron, GitKraken |
+| Documentation | LaTeX, R Markdown, Quarto |
+| Office Software | Word, Powerpoint, OnlyOffice Suite |
+
+---
+
+## Personal
+
+### Honors & Achievements
+
+#### Eagle Scout
+*Scouting America | 2021*
+
+Eagle Scout is the highest rank given by Scouting BSA. To achieve it, I planned and executed a service project, including design, fundraising, procurement, and construction. Additionally, I earned over 21 merit badges, ranging from Citizenship in the Community to Camping.
+
+### Interests
+
+Outside of my professional and academic work, I enjoy rock climbing, cycling, hiking, and exploring open-source technologies. I'm currently exploring Linux and open-weight, self-hosted models.

@@ -1,3 +1,5 @@
+# THIS IS NOT THE MAIN ANALYSIS!
+
 # I need a clean environment to think. Analysis V1 was created when I was still learning to code
 # it's structure gives me a headache. This is a continuation of analysis V2, hence the suffix.
 
@@ -524,7 +526,7 @@ set.seed(1)
 n_obs <- nrow(binaryImp$data)
 train_idx <- sample.int(n_obs, size = floor(0.7 * n_obs), replace = FALSE)
 
-### TODO: find and use test statistic for model significance of quasibinomial svy model.
+### Finds and use tests statistic for model significance of quasibinomial svy model.
 t <- with(binaryImp, {
     d <- tibble(
         binaryHGC,

@@ -1,0 +1,40 @@
+
+---
+title: "Christopher Byrd"
+subtitle: "Quantitative Social Scientist"
+---
+
+My work explores social and institutional issues through
+quantitative research, rigorous statistical modeling, and
+detailed reporting.
+
+## Featured Research
+
+::: {.research-card}
+
+### The Interplay of Race/Ethnicity and Parental Education in College Completion
+
+A cohort analysis utilizing data from the National
+Longitudinal Survey of Youth 1997 (NLSY97).
+
+[Explore the project.](social_research/index.qmd)\
+[Read the paper.](https://github.com/CFrameCollision/Portfolio/blob/main/social_research/LaTeXPaper/socioPaper.pdf)
+
+:::
+
+
+## Technical Competencies
+
+| Statistical Methods | Programming & Tools |
+|---|---|
+| Ordinal logistic regression | R |
+| Multiple imputation | Tidyverse |
+| Principal component analysis | RStudio / Positron |
+| Exploratory factor analysis | ggplot2 |
+| Path modeling | Git / GitHub |
+| Survey-weighted analyses | LaTeX |
+
+## Contact
+
+[GitHub](https://github.com/CFrameCollision)\
+[Email](mailto:cframecollision.dev@proton.me)

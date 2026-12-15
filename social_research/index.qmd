@@ -1,0 +1,64 @@
+
+---
+title: "The Interplay of Race/Ethnicity and Parental Education in Educational Attainment: A Cohort Analysis"
+author: "Christopher Byrd"
+engine: knitr
+---
+
+## Research Overview
+
+This research investigates the relationship between
+race/ethnicity, parental education, and educational
+attainment using data from the NLSY97.
+
+[Download the full research paper.](LaTeXPaper/socioPaper.pdf)
+
+[View the source code on GitHub.](https://github.com/CFrameCollision/Portfolio/tree/main/social_research)
+
+## Methodology
+
+- Multiple imputation by chained equations (MICE)
+- Proportional odds logistic regression
+- Survey-weighted statistical analysis
+- Missing-data analysis
+- Interaction effects
+
+[Make this better ^]
+
+## Results
+
+### Predicted Probabilities
+
+![Predicted probabilities](probabilityplot.png)
+
+### Log Odds
+
+![Regression coefficients](paperLogOdds.png)
+
+### Model Cutpoints
+
+![Model thresholds](paperCutpoints.png)
+
+### Pooled Regression Results
+
+```{r}
+#| echo: false
+
+results <- read.csv("POMpooled.csv")
+
+results <- results[-c(1, 9)]
+
+knitr::kable(
+  results,
+  digits = 3,
+  caption = "Pooled proportional odds model results"
+)
+```
+
+## Discussion
+
+[Insert a description here.]
+
+## Reproducibility
+
+The original R scripts are available within the associated GitHub repository for this website.

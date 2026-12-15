@@ -33,7 +33,7 @@ library(naniar)
 library(car)
 library(mice)
 library(survey)
-# library(MissMech)
+library(MissMech)
 # library(papaja)
 library(VIM)
 library(effects)
@@ -42,6 +42,7 @@ library(stargazer)
 library(Hmisc)
 library(VGAM)
 library(svyVGAM)
+library(jtools)
 
 options(scipen = 999)
 
@@ -590,8 +591,8 @@ pooled
 
 svygolr <- with(imp, {
   des <- svydesign(
-    ids = ~VSTRAT_1997,
-    strata = ~VPSU_1997,
+    ids = ~VPSU_1997,
+    strata = ~VSTRAT_1997,
     weights = ~SAMPLING_WEIGHT_CC_2017,
     nest = TRUE
   )
@@ -827,8 +828,8 @@ imp_data$degree_num <- factor(
 
 svy_model <- with(imp, {
   svy_design <- svydesign(
-    ids = ~VSTRAT_1997,
-    strata = ~VPSU_1997,
+    ids = ~VPSU_1997,
+    strata = ~VSTRAT_1997,
     weights = ~SAMPLING_WEIGHT_CC_2017,
     nest = TRUE
   )

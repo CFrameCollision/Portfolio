@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Christopher Byrd",
+    "section": "",
+    "text": "My work explores social and institutional issues through quantitative research, rigorous statistical modeling, and detailed reporting."
+  },
+  {
+    "objectID": "index.html#featured-research",
+    "href": "index.html#featured-research",
+    "title": "Christopher Byrd",
+    "section": "Featured Research",
+    "text": "Featured Research\n\nThe Interplay of Race/Ethnicity and Parental Education in College Completion\nA cohort analysis utilizing data from the National Longitudinal Survey of Youth 1997 (NLSY97).\nExplore the project.\nRead the paper."
+  },
+  {
+    "objectID": "index.html#technical-competencies",
+    "href": "index.html#technical-competencies",
+    "title": "Christopher Byrd",
+    "section": "Technical Competencies",
+    "text": "Technical Competencies\n\n\n\nStatistical Methods\nProgramming & Tools\n\n\n\n\nOrdinal logistic regression\nR\n\n\nMultiple imputation\nTidyverse\n\n\nPrincipal component analysis\nRStudio / Positron\n\n\nExploratory factor analysis\nggplot2\n\n\nPath modeling\nGit / GitHub\n\n\nSurvey-weighted analyses\nLaTeX"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Christopher Byrd",
+    "section": "Contact",
+    "text": "Contact\nGitHub\nEmail"
+  },
+  {
+    "objectID": "social_research/index.html",
+    "href": "social_research/index.html",
+    "title": "The Interplay of Race/Ethnicity and Parental Education in Educational Attainment: A Cohort Analysis",
+    "section": "",
+    "text": "This research investigates the relationship between race/ethnicity, parental education, and educational attainment using data from the NLSY97.\nDownload the full research paper.\nView the source code on GitHub."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Social Scientist | Transforming Data to Interpersonal Insights\nWashington, United States\nGitHub | LinkedIn | Email | Download Résumé\n\n\nI’m a criminology graduate of Whitworth University, exploring the intersection between data and social science. By combining a foundation in empathy with technical proficiency in data analysis, I discover interpersonal insights and areas for positive change. Through the R programming language and Tidyverse ecosystem, I clean and transform chaotic, unstructured data into informative stories.\n\n\n\n\n\n\n\n\nNordstrom | Kennewick, WA\nNovember 2026 - Present\n\nReduce shrink by ensuring proper security tagging and RFID implementation for incoming product.\nConduct weekly RFID scans and audits to identify discrepancies and verify inventory accuracy.\nImplemented monthly work safety demonstrations as lead of the store safety committee.\n\n\n\n\nNordstrom | Pittsburgh, PA\nSeptember 2026 - November 2026\n\nUsed APPRISS exception-based reporting to flag potential internal theft, then cross-referenced transaction records with security footage to build cases for escalation to regional investigators.\nDiscovered multiple cases of internal loss by conducting bag checks and stock sweeps.\nReviewed store security footage manually and through the use of automated-detection tools.\nProtected spaces and people by documenting policy violations and maintaining first-aid and CPR skills.\n\n\n\n\nWhitworth University | Spokane, WA\nSeptember 2025 – May 2026\n\nAnalyzed student survey data using PCA and factor analysis to examine student engagement and its relationship to retention.\nMerged and cleaned longitudinal student survey data in R, covering 900+ responses.\nCompared imputation methods within Multiple Imputations by Chained Expressions (MICE) to maximize usable data where missing survey followup occurred.\nDeveloped path models, OLS regressions, and proportional odds logit regressions.\n\n\n\n\nNordstrom | Spokane, WA/Pittsburgh, PA\nSeptember 2023 – September 2026\n\nProvided exceptional service by utilizing Nordstrom’s 5-point selling standards, leading to a high volume of returning customers.\nBalanced competing customer needs and operational responsibilities in a timely manner.\n\n\n\n\n\n\n\nCriminology, BA\n2021 – 2026\n\nRelevant Coursework: Statistical Analysis in Sociology, Social Research, Practicuum.\n2026 Department Writing Award for Sociology\n\n\n\n\n\n\n\n\n\n\n\n\nCategory\nProficiencies\n\n\n\n\nProgramming\nR\n\n\nStatistical Methods\nEFA, ordinal regression, multiple imputation, path modeling, PCA\n\n\nData Management\nTidyverse, Excel\n\n\nDevelopment Tools\nGit, GitHub, RStudio, Positron, GitKraken\n\n\nDocumentation\nLaTeX, R Markdown, Quarto\n\n\nOffice Software\nWord, Powerpoint, OnlyOffice Suite\n\n\n\n\n\n\n\n\n\n\n\n\nScouting America | 2021\nEagle Scout is the highest rank given by Scouting BSA. To achieve it, I planned and executed a service project, including design, fundraising, procurement, and construction. Additionally, I earned over 21 merit badges, ranging from Citizenship in the Community to Camping.\n\n\n\n\nOutside of my professional and academic work, I enjoy rock climbing, cycling, hiking, and exploring open-source technologies. I’m currently exploring Linux and open-weight, self-hosted models."
+  },
+  {
+    "objectID": "about.html#personal-experience",
+    "href": "about.html#personal-experience",
+    "title": "About",
+    "section": "Personal Experience",
+    "text": "Personal Experience"
+  },
+  {
+    "objectID": "about.html#professional-experience",
+    "href": "about.html#professional-experience",
+    "title": "About",
+    "section": "",
+    "text": "Testing a job thing"
+  },
+  {
+    "objectID": "about.html#about-me",
+    "href": "about.html#about-me",
+    "title": "About",
+    "section": "",
+    "text": "I’m a criminology graduate of Whitworth University, exploring the intersection between data and social science. By combining a foundation in empathy with technical proficiency in data analysis, I discover interpersonal insights and areas for positive change. Through the R programming language and Tidyverse ecosystem, I clean and transform chaotic, unstructured data into informative stories."
+  },
+  {
+    "objectID": "about.html#professional",
+    "href": "about.html#professional",
+    "title": "About",
+    "section": "",
+    "text": "Nordstrom | Kennewick, WA\nNovember 2026 - Present\n\nReduce shrink by ensuring proper security tagging and RFID implementation for incoming product.\nConduct weekly RFID scans and audits to identify discrepancies and verify inventory accuracy.\nImplemented monthly work safety demonstrations as lead of the store safety committee.\n\n\n\n\nNordstrom | Pittsburgh, PA\nSeptember 2026 - November 2026\n\nUsed APPRISS exception-based reporting to flag potential internal theft, then cross-referenced transaction records with security footage to build cases for escalation to regional investigators.\nDiscovered multiple cases of internal loss by conducting bag checks and stock sweeps.\nReviewed store security footage manually and through the use of automated-detection tools.\nProtected spaces and people by documenting policy violations and maintaining first-aid and CPR skills.\n\n\n\n\nWhitworth University | Spokane, WA\nSeptember 2025 – May 2026\n\nAnalyzed student survey data using PCA and factor analysis to examine student engagement and its relationship to retention.\nMerged and cleaned longitudinal student survey data in R, covering 900+ responses.\nCompared imputation methods within Multiple Imputations by Chained Expressions (MICE) to maximize usable data where missing survey followup occurred.\nDeveloped path models, OLS regressions, and proportional odds logit regressions.\n\n\n\n\nNordstrom | Spokane, WA/Pittsburgh, PA\nSeptember 2023 – September 2026\n\nProvided exceptional service by utilizing Nordstrom’s 5-point selling standards, leading to a high volume of returning customers.\nBalanced competing customer needs and operational responsibilities in a timely manner.\n\n\n\n\n\n\n\nCriminology, BA\n2021 – 2026\n\nRelevant Coursework: Statistical Analysis in Sociology, Social Research, Practicuum.\n2026 Department Writing Award for Sociology\n\n\n\n\n\n\n\n\n\n\n\n\nCategory\nProficiencies\n\n\n\n\nProgramming\nR\n\n\nStatistical Methods\nEFA, ordinal regression, multiple imputation, path modeling, PCA\n\n\nData Management\nTidyverse, Excel\n\n\nDevelopment Tools\nGit, GitHub, RStudio, Positron, GitKraken\n\n\nDocumentation\nLaTeX, R Markdown, Quarto\n\n\nOffice Software\nWord, Powerpoint, OnlyOffice Suite"
+  },
+  {
+    "objectID": "about.html#personal",
+    "href": "about.html#personal",
+    "title": "About",
+    "section": "",
+    "text": "Scouting America | 2021\nEagle Scout is the highest rank given by Scouting BSA. To achieve it, I planned and executed a service project, including design, fundraising, procurement, and construction. Additionally, I earned over 21 merit badges, ranging from Citizenship in the Community to Camping.\n\n\n\n\nOutside of my professional and academic work, I enjoy rock climbing, cycling, hiking, and exploring open-source technologies. I’m currently exploring Linux and open-weight, self-hosted models."
+  },
+  {
+    "objectID": "social_research/index.html#research-overview",
+    "href": "social_research/index.html#research-overview",
+    "title": "The Interplay of Race/Ethnicity and Parental Education in Educational Attainment: A Cohort Analysis",
+    "section": "",
+    "text": "This research investigates the relationship between race/ethnicity, parental education, and educational attainment using data from the NLSY97.\nDownload the full research paper.\nView the source code on GitHub."
+  },
+  {
+    "objectID": "social_research/index.html#methodology",
+    "href": "social_research/index.html#methodology",
+    "title": "The Interplay of Race/Ethnicity and Parental Education in Educational Attainment: A Cohort Analysis",
+    "section": "Methodology",
+    "text": "Methodology\n\nMultiple imputation by chained equations (MICE)\nProportional odds logistic regression\nSurvey-weighted statistical analysis\nMissing-data analysis\nInteraction effects\n\n[Make this better ^]"
+  },
+  {
+    "objectID": "social_research/index.html#results",
+    "href": "social_research/index.html#results",
+    "title": "The Interplay of Race/Ethnicity and Parental Education in Educational Attainment: A Cohort Analysis",
+    "section": "Results",
+    "text": "Results\n\nPredicted Probabilities\n\n\n\nPredicted probabilities\n\n\n\n\nLog Odds\n\n\n\nRegression coefficients\n\n\n\n\nModel Cutpoints\n\n\n\nModel thresholds\n\n\n\n\nPooled Regression Results\n\n\n\nPooled proportional odds model results\n\n\n\n\n\n\n\n\n\n\n\nterm\nestimate\nExp.OR\nstd.error\nstatistic\ndf\np.value\n\n\n\n\nHGCParentEd\n0.31539\n1.37080\n0.01290\n24.44154\n1225.78142\n0.000\n\n\nDV_RACE_BLACK\n-0.35319\n0.70245\n0.33589\n-1.05150\n183.49418\n0.294\n\n\nDV_RACE_HISPANIC\n2.12674\n8.38747\n0.24388\n8.72026\n837.64902\n0.000\n\n\nDV_RACE_MIXED\n-0.60886\n0.54397\n1.39689\n-0.43587\n212.98025\n0.663\n\n\nHGCParentEd:DV_RACE_BLACK\n-0.00775\n0.99228\n0.02519\n-0.30778\n180.96087\n0.759\n\n\nHGCParentEd:DV_RACE_HISPANIC\n-0.18025\n0.83506\n0.01901\n-9.48112\n629.05546\n0.000\n\n\nHGCParentEd:DV_RACE_MIXED\n0.00492\n1.00494\n0.09147\n0.05383\n283.46751\n0.957\n\n\n\n\n\n\n\n\nNA\n\n\nterm\nestimate\nstd.error\nstatistic\ndf\np.value\nNA\n\n\nNone|GED\n1.29835\n0.18271\n7.10594\n1994.93353\n0.00000\nNA\n\n\nGED|HS\n2.50778\n0.18066\n13.88137\n1569.12418\n0.00000\nNA\n\n\nHS|AA\n4.54876\n0.18585\n24.47482\n1144.05748\n0.00000\nNA\n\n\nAA|BA\n5.02543\n0.18823\n26.69807\n1111.77536\n0.00000\nNA\n\n\nBA|MA\n6.66203\n0.19898\n33.48022\n1123.84363\n0.00000\nNA\n\n\nMA|PhD\n9.28300\n0.24342\n38.13569\n1927.32437\n0.00000\nNA\n\n\n\n\n\n\n\n\nNA\n\n\n\n\n\n\n\n\nNA\n\n\n\n\n\n\n\n\nNA"
+  },
+  {
+    "objectID": "social_research/index.html#discussion",
+    "href": "social_research/index.html#discussion",
+    "title": "The Interplay of Race/Ethnicity and Parental Education in Educational Attainment: A Cohort Analysis",
+    "section": "Discussion",
+    "text": "Discussion\n[Insert a description here.]"
+  },
+  {
+    "objectID": "social_research/index.html#reproducibility",
+    "href": "social_research/index.html#reproducibility",
+    "title": "The Interplay of Race/Ethnicity and Parental Education in Educational Attainment: A Cohort Analysis",
+    "section": "Reproducibility",
+    "text": "Reproducibility\nThe original R scripts are available within the associated GitHub repository for this website."
+  }
+]

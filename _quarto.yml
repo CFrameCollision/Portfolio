@@ -1,0 +1,48 @@
+
+project:
+  type: website
+  output-dir: webdocs
+  render:
+    - index.qmd
+    - about.qmd
+    - social_research/index.qmd
+
+website:
+  title: "Christopher Byrd | Research Portfolio"
+  site-url: https://cframecollision.github.io/Portfolio/
+  repo-url: https://github.com/CFrameCollision/Portfolio
+  repo-actions: [source]
+  search: true
+  open-graph: true
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Research
+        menu:
+          - href: social_research/index.qmd
+            text: Educational Attainment
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/CFrameCollision
+
+  page-footer:
+    center: "Christopher Byrd | Quantitative Social Scientist"
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+    code-fold: true
+    code-copy: true
+    code-tools: true
+
+execute:
+  warning: false
+  message: false
