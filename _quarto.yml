@@ -9,7 +9,7 @@ project:
 
 website:
   title: "Christopher Byrd | Research Portfolio"
-  site-url: https://cframecollision.github.io/Portfolio/
+  site-url: https://www.cframecollision.dev/
   repo-url: https://github.com/CFrameCollision/Portfolio
   repo-actions: [source]
   search: true

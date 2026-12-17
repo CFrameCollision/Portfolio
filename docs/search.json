@@ -46,7 +46,7 @@
     "href": "index.html",
     "title": "Christopher Byrd",
     "section": "",
-    "text": "My work explores social and institutional issues through quantitative research, rigorous statistical modeling, and detailed reporting."
+    "text": "My work explores social and institutional issues through rigorous statistical modeling and detailed reporting."
   },
   {
     "objectID": "index.html#featured-research",
@@ -60,14 +60,14 @@
     "href": "index.html#technical-competencies",
     "title": "Christopher Byrd",
     "section": "Technical Competencies",
-    "text": "Technical Competencies\n\n\n\nStatistical Methods\nProgramming & Tools\n\n\n\n\nOrdinal logistic regression\nR\n\n\nMultiple imputation\nTidyverse\n\n\nPrincipal component analysis\nRStudio / Positron\n\n\nExploratory factor analysis\nggplot2\n\n\nPath modeling\nGit / GitHub\n\n\nSurvey-weighted analyses\nLaTeX"
+    "text": "Technical Competencies\nOrdinal logistic regression R Multiple imputation Tidyverse Principal component analysis RStudio / Positron Exploratory factor analysis ggplot2 Path modeling Git / GitHub Survey-weighted analyses LaTeX"
   },
   {
     "objectID": "index.html#contact",
     "href": "index.html#contact",
     "title": "Christopher Byrd",
     "section": "Contact",
-    "text": "Contact\nGitHub\nEmail"
+    "text": "Contact\n\n Email  LinkedIn  GitHub"
   },
   {
     "objectID": "about.html",

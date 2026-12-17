@@ -4,9 +4,7 @@ title: "Christopher Byrd"
 subtitle: "Quantitative Social Scientist"
 ---
 
-My work explores social and institutional issues through
-quantitative research, rigorous statistical modeling, and
-detailed reporting.
+My work explores social and institutional issues through rigorous statistical modeling and detailed reporting.
 
 ## Featured Research
 
@@ -17,7 +15,7 @@ detailed reporting.
 A cohort analysis utilizing data from the National
 Longitudinal Survey of Youth 1997 (NLSY97).
 
-[Explore the project.](social_research/index.qmd)\
+[Explore the project.](social_research/index.qmd){.portfolio-button}\
 [Read the paper.](https://github.com/CFrameCollision/Portfolio/blob/main/social_research/LaTeXPaper/socioPaper.pdf)
 
 :::
@@ -25,16 +23,23 @@ Longitudinal Survey of Youth 1997 (NLSY97).
 
 ## Technical Competencies
 
-| Statistical Methods | Programming & Tools |
-|---|---|
-| Ordinal logistic regression | R |
-| Multiple imputation | Tidyverse |
-| Principal component analysis | RStudio / Positron |
-| Exploratory factor analysis | ggplot2 |
-| Path modeling | Git / GitHub |
-| Survey-weighted analyses | LaTeX |
+[Ordinal logistic regression]{.skill-tag}
+[R]{.skill-tag}
+[Multiple imputation]{.skill-tag}
+[Tidyverse]{.skill-tag}
+[Principal component analysis]{.skill-tag}
+[RStudio / Positron]{.skill-tag}
+[Exploratory factor analysis]{.skill-tag}
+[ggplot2]{.skill-tag}
+[Path modeling]{.skill-tag}
+[Git / GitHub]{.skill-tag}
+[Survey-weighted analyses]{.skill-tag}
+[LaTeX]{.skill-tag}
 
 ## Contact
 
-[GitHub](https://github.com/CFrameCollision)\
-[Email](mailto:cframecollision.dev@proton.me)
+::: {.contact-buttons}
+[<i class="bi bi-envelope"></i> Email](mailto:cframecollision.dev@proton.me){.contact-button}
+[<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/christopher-byrd-b83a7a28a/){.contact-button}
+[<i class="bi bi-github"></i> GitHub](https://github.com/CFrameCollision){.contact-button}
+:::
