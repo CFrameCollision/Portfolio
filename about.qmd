@@ -11,10 +11,12 @@ permalink: /about/
 
 Washington, United States
 
-[GitHub](https://github.com/CFrameCollision) | 
-[LinkedIn](https://www.linkedin.com/in/christopher-byrd-b83a7a28a/) | 
-[Email](mailto:cframecollision.dev@proton.me) | 
-[Download Résumé](./assets/resume.pdf)
+::: {.contact-buttons}
+[<i class="bi bi-envelope"></i> Email](mailto:cframecollision.dev@proton.me){.contact-button}
+[<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/christopher-byrd-b83a7a28a/){.contact-button}
+[<i class="bi bi-github"></i> GitHub](https://github.com/CFrameCollision){.contact-button}
+[<i class="bi bi-download"></i> Download Résumé](./assets/resume.pdf){.contact-button}
+:::
 
 ## About Me
 
